@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coleção Compartilhada</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/assets/css/style.css" />
+  </head>
+  <body>
+    <header
+      class="cabecalho d-flex justify-content-between align-items-center px-4 py-3"
+    >
+      <h1 class="fs-3 fw-bold">
+        <a href="/index.html" class="text-decoration-none text-white"
+          >Coleção Magic</a
+        >
+      </h1>
+      <div class="d-flex align-items-center gap-2">
+        <span id="usuario-compartilhado" class="text-white fw-bold"></span>
+        <a href="/index.html" class="btn-header-login">Voltar</a>
+      </div>
+    </header>
+
+    <main class="principal container-fluid" style="margin-top: 80px">
+      <div class="row">
+        <nav
+          class="menu-lateral col-12 col-md-2 col-lg-2 mb-4 mb-md-0 d-none d-md-block"
+        >
+          <ul class="nav flex-column">
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link fw-bold text-warning"
+                href="/html/colecao_publica.html"
+                id="nav-home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link fw-bold text-warning"
+                href="/html/colecao_publica_favoritos.html"
+                id="nav-favoritos"
+                >Favoritos</a
+              >
+            </li>
+            <li class="nav-item mb-2">
+              <a
+                class="nav-link fw-bold text-warning"
+                href="/html/colecao_publica_estatisticas.html"
+                id="nav-estatisticas"
+                >Estatísticas</a
+              >
+            </li>
+
+            <li class="nav-item mb-2">
+              <a class="nav-link fw-bold text-warning" href="#">Sobre</a>
+            </li>
+            <!-- SEÇÃO: PESQUISA NO SIDEBAR -->
+            <section
+              class="pesquisa pesquisa-sidebar bg-warning rounded p-2 mt-4"
+            >
+              <h6 class="mb-2 text-white fs-7">Pesquisa</h6>
+              <form class="d-flex flex-column gap-1 mb-2">
+                <input
+                  type="text"
+                  class="form-control form-control-sm"
+                  placeholder="Nome"
+                  style="font-size: 0.85rem"
+                />
+                <input
+                  type="number"
+                  class="form-control form-control-sm"
+                  placeholder="Custo"
+                  style="font-size: 0.85rem"
+                />
+                <button
+                  type="submit"
+                  class="buscar btn btn-dark btn-sm fw-bold"
+                  style="font-size: 0.8rem; padding: 0.35rem 0.5rem"
+                >
+                  Buscar
+                </button>
+              </form>
+              <div class="cores">
+                <h6 class="mb-2 text-white fs-7">Cores</h6>
+                <div class="botoes-cores d-flex gap-1 flex-wrap">
+                  <button class="mana branca"></button>
+                  <button class="mana azul"></button>
+                  <button class="mana preta"></button>
+                  <button class="mana vermelha"></button>
+                  <button class="mana verde"></button>
+                  <button class="mana incolor"></button>
+                </div>
+              </div>
+            </section>
+          </ul>
+        </nav>
+
+        <div
+          class="offcanvas offcanvas-start d-md-none"
+          tabindex="-1"
+          id="offcanvasMenu"
+          aria-labelledby="offcanvasMenuLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasMenuLabel">Menu</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="nav flex-column">
+              <li class="nav-item mb-2">
+                <a
+                  class="nav-link fw-bold text-warning"
+                  href="/html/colecao_publica.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a
+                  class="nav-link fw-bold text-warning"
+                  href="/html/colecao_publica_favoritos.html"
+                  >Favoritos</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a
+                  class="nav-link fw-bold text-warning"
+                  href="/html/colecao_publica_estatisticas.html"
+                  >Estatísticas</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ÁREA DE CARTAS -->
+        <section class="galeria col-12 col-md-10 col-lg-10">
+          <!-- SEÇÃO: CARROSSEL DE ITENS EM DESTAQUE -->
+          <section class="destaques mb-4">
+            <h2 class="mb-3 px-3 py-2 rounded bg-warning text-white shadow">
+              Cartas em Destaque
+            </h2>
+            <div
+              id="carrosselDestaque"
+              class="carousel slide"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-indicators"></div>
+              <div class="carousel-inner"></div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carrosselDestaque"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carrosselDestaque"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Próximo</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- SEÇÃO: TODAS AS CARTAS -->
+          <section class="todas-cartas mb-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="px-3 py-2 rounded bg-warning text-white shadow m-0">
+                Todas as Cartas da Coleção
+              </h2>
+              <div class="dropdown">
+                <button
+                  class="btn btn-warning dropdown-toggle fw-bold"
+                  type="button"
+                  id="dropdownOrdenacao"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Ordenar por: Data Adicionada
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="dropdownOrdenacao">
+                  <li>
+                    <a class="dropdown-item" href="#" data-ordenacao="data"
+                      >Data Adicionada</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#" data-ordenacao="nome"
+                      >Ordem Alfabética</a
+                    >
+                  </li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#" data-ordenacao="mana-asc"
+                      >Custo de Mana (Crescente)</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#" data-ordenacao="mana-desc"
+                      >Custo de Mana (Decrescente)</a
+                    >
+                  </li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li>
+                    <a class="dropdown-item" href="#" data-ordenacao="tipo"
+                      >Tipo da Carta</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#" data-ordenacao="raridade"
+                      >Raridade</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="row" id="container-cards"></div>
+          </section>
+
+          <!-- SEÇÃO: PESQUISA -->
+          <section class="pesquisa bg-warning rounded p-4 mb-4">
+            <h2 class="mb-3 text-white">Pesquisa de carta</h2>
+            <form class="d-flex gap-3 mb-3">
+              <input type="text" class="form-control" placeholder="Nome" />
+              <input type="number" class="form-control" placeholder="Custo" />
+              <button type="submit" class="buscar btn btn-dark fw-bold">
+                Buscar
+              </button>
+            </form>
+            <div class="cores">
+              <h3 class="mb-2 text-white">Cores</h3>
+              <div class="botoes-cores d-flex gap-3">
+                <button class="mana branca"></button>
+                <button class="mana azul"></button>
+                <button class="mana preta"></button>
+                <button class="mana vermelha"></button>
+                <button class="mana verde"></button>
+                <button class="mana incolor"></button>
+              </div>
+            </div>
+          </section>
+        </section>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Flag para indicar que esta é uma página pública
+      window.isPaginaPublica = true;
+    </script>
+    <script src="/assets/js/colecao_publica.js"></script>
+  </body>
+</html>

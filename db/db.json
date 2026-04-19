@@ -1,0 +1,3936 @@
+{
+  "usuarios": [
+    {
+      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com"
+    },
+    {
+      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com"
+    }
+  ],
+  "cartas": [
+    {
+      "nome": "Lightning Bolt",
+      "preco": "$1.17",
+      "descricao": "Instant",
+      "custoMana": "R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Destaque",
+      "imagem": "https://cards.scryfall.io/normal/front/7/7/77c6fa74-5543-42ac-9ead-0e890b188e99.jpg?1706239968",
+      "resumo": "Lightning Bolt deals 3 damage to any target.",
+      "detalhes": {
+        "artista": "Christopher Moeller",
+        "set": "Ravnica: Clue Edition",
+        "numero": "141",
+        "texto": "Lightning Bolt deals 3 damage to any target.",
+        "formato": "Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/7/77c6fa74-5543-42ac-9ead-0e890b188e99.jpg?1706239968"
+        }
+      ],
+      "importedAt": "2025-12-01T00:02:35.865Z",
+      "set_code": "clu",
+      "id": 1
+    },
+    {
+      "nome": "Swords to Plowshares",
+      "preco": "$1.22",
+      "descricao": "Instant",
+      "custoMana": "W",
+      "cores": [
+        "branco"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Destaque",
+      "imagem": "https://cards.scryfall.io/normal/front/0/e/0e7ff4dc-af63-4342-9a44-d059e62bd14c.jpg?1752944384",
+      "resumo": "Exile target creature. Its controller gains life equal to its power.",
+      "detalhes": {
+        "artista": "Nadia Hurianova",
+        "set": "Edge of Eternities Commander",
+        "numero": "45",
+        "texto": "Exile target creature. Its controller gains life equal to its power.",
+        "formato": "Legacy, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/0/e/0e7ff4dc-af63-4342-9a44-d059e62bd14c.jpg?1752944384"
+        }
+      ],
+      "importedAt": "2025-12-01T00:02:36.739Z",
+      "set_code": "eoc",
+      "id": 2
+    },
+    {
+      "nome": "Counterspell",
+      "preco": "$1.44",
+      "descricao": "Instant",
+      "custoMana": "UU",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Destaque",
+      "imagem": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1751282477",
+      "resumo": "Counter target spell.",
+      "detalhes": {
+        "artista": "Zack Stella",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "114",
+        "texto": "Counter target spell.",
+        "formato": "Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1751282477"
+        }
+      ],
+      "importedAt": "2025-12-01T00:02:37.248Z",
+      "set_code": "dsc",
+      "id": 3
+    },
+    {
+      "nome": "Reanimate",
+      "preco": "$5.41",
+      "descricao": "Sorcery",
+      "custoMana": "B",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Destaque",
+      "imagem": "https://cards.scryfall.io/normal/front/3/6/368b6903-5fc4-43e7-bd44-46b8107c8bb4.jpg?1738000013",
+      "resumo": "Put target creature card from a graveyard onto the battlefield under your control. You lose life equal to its mana value.",
+      "detalhes": {
+        "artista": "Johann Bodin",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "155",
+        "texto": "Put target creature card from a graveyard onto the battlefield under your control. You lose life equal to its mana value.",
+        "formato": "Legacy, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/3/6/368b6903-5fc4-43e7-bd44-46b8107c8bb4.jpg?1738000013"
+        }
+      ],
+      "importedAt": "2025-12-01T00:02:37.666Z",
+      "set_code": "dsc",
+      "id": 4
+    },
+    {
+      "nome": "Rancor",
+      "preco": "$1.30",
+      "descricao": "Enchantment — Aura",
+      "custoMana": "G",
+      "cores": [
+        "verde"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Destaque",
+      "imagem": "https://cards.scryfall.io/normal/front/8/6/86d6b411-4a31-4bfc-8dd6-e19f553bb29b.jpg?1673148169",
+      "resumo": "Enchant creature\nEnchanted creature gets +2/+0 and has trample.\nWhen this Aura is put into a graveyard from the battlefield, return it to its owner's hand.",
+      "detalhes": {
+        "artista": "Kev Walker",
+        "set": "Double Masters 2022",
+        "numero": "156",
+        "texto": "Enchant creature\nEnchanted creature gets +2/+0 and has trample.\nWhen this Aura is put into a graveyard from the battlefield, return it to its owner's hand.",
+        "formato": "Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/8/6/86d6b411-4a31-4bfc-8dd6-e19f553bb29b.jpg?1673148169"
+        }
+      ],
+      "importedAt": "2025-12-01T00:02:38.088Z",
+      "set_code": "2x2",
+      "id": 5
+    },
+    {
+      "nome": "Phyrexian Metamorph",
+      "preco": "$2.57",
+      "descricao": "Artifact Creature — Phyrexian Shapeshifter",
+      "custoMana": "3U/P",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/5/a564c2e8-f49f-4ed7-850f-7c8bc92e4926.jpg?1752944622",
+      "resumo": "({U/P} can be paid with either {U} or 2 life.)\nYou may have this creature enter as a copy of any artifact or creature on the battlefield, except it's an artifact in addition to its other types.",
+      "detalhes": {
+        "artista": "Jana Schirmer & Johannes Voss",
+        "set": "Edge of Eternities Commander",
+        "numero": "75",
+        "texto": "({U/P} can be paid with either {U} or 2 life.)\nYou may have this creature enter as a copy of any artifact or creature on the battlefield, except it's an artifact in addition to its other types.",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "0",
+        "resistencia": "0"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/5/a564c2e8-f49f-4ed7-850f-7c8bc92e4926.jpg?1752944622"
+        }
+      ],
+      "importedAt": "2025-12-01T00:04:11.541Z",
+      "set_code": "eoc",
+      "id": 6
+    },
+    {
+      "nome": "Ashiok, Dream Render",
+      "preco": "$1.56",
+      "descricao": "Legendary Planeswalker — Ashiok",
+      "custoMana": "1U/BU/B",
+      "cores": [
+        "preto",
+        "azul"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/f/2/f2df3258-c053-48a8-974f-d80899b2cd93.jpg?1557577343",
+      "resumo": "Spells and abilities your opponents control can't cause their controller to search their library.\n−1: Target player mills four cards. Then exile each opponent's graveyard.",
+      "detalhes": {
+        "artista": "Cynthia Sheppard",
+        "set": "War of the Spark",
+        "numero": "228",
+        "texto": "Spells and abilities your opponents control can't cause their controller to search their library.\n−1: Target player mills four cards. Then exile each opponent's graveyard.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "lealdade": "5"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/f/2/f2df3258-c053-48a8-974f-d80899b2cd93.jpg?1557577343"
+        }
+      ],
+      "importedAt": "2025-12-01T00:04:12.080Z",
+      "set_code": "war",
+      "id": 7
+    },
+    {
+      "nome": "Mind Stone",
+      "preco": "$0.12",
+      "descricao": "Artifact",
+      "custoMana": "2",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/f/1/f1f616f2-d69d-4763-8ff0-3eb05a543926.jpg?1726285311",
+      "resumo": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+      "detalhes": {
+        "artista": "Camille Alquier",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "248",
+        "texto": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+        "formato": "Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/f/1/f1f616f2-d69d-4763-8ff0-3eb05a543926.jpg?1726285311"
+        }
+      ],
+      "importedAt": "2025-12-01T00:28:51.953Z",
+      "set_code": "dsc",
+      "id": 8
+    },
+    {
+      "nome": "Rakshasa's Bargain",
+      "preco": "$0.13",
+      "descricao": "Instant",
+      "custoMana": "2/B2/G2/U",
+      "cores": [
+        "preto",
+        "verde",
+        "azul"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/5/c/5c409f4f-3b2c-4c33-b850-55b2a46f51ca.jpg?1743204844",
+      "resumo": "Look at the top four cards of your library. Put two of them into your hand and the rest into your graveyard.",
+      "detalhes": {
+        "artista": "Yigit Koroglu",
+        "set": "Tarkir: Dragonstorm",
+        "numero": "214",
+        "texto": "Look at the top four cards of your library. Put two of them into your hand and the rest into your graveyard.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/5/c/5c409f4f-3b2c-4c33-b850-55b2a46f51ca.jpg?1743204844"
+        }
+      ],
+      "importedAt": "2025-12-01T00:29:39.087Z",
+      "set_code": "tdm",
+      "id": 9
+    },
+    {
+      "nome": "Flotsam // Jetsam",
+      "preco": "$0.17",
+      "descricao": "Instant // Sorcery",
+      "custoMana": "1G/U//4U/BU/B",
+      "cores": [
+        "preto",
+        "verde",
+        "azul"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/1/c1500cbf-5619-465e-a97b-75e676ce789b.jpg?1706900060",
+      "resumo": "Mill three cards. Investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nEach opponent mills three cards, then you may cast a spell from each opponent's graveyard without paying its mana cost. If a spell cast this way would be put into a graveyard, exile it instead.",
+      "detalhes": {
+        "artista": "Anastasia Ovchinnikova",
+        "set": "Murders at Karlov Manor",
+        "numero": "247",
+        "texto": "Mill three cards. Investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nEach opponent mills three cards, then you may cast a spell from each opponent's graveyard without paying its mana cost. If a spell cast this way would be put into a graveyard, exile it instead.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/1/c1500cbf-5619-465e-a97b-75e676ce789b.jpg?1706900060"
+        }
+      ],
+      "importedAt": "2025-12-01T00:49:30.781Z",
+      "set_code": "mkm",
+      "id": 11
+    },
+    {
+      "nome": "Ragavan, Nimble Pilferer",
+      "preco": "$33.40",
+      "descricao": "Legendary Creature — Monkey Pirate",
+      "custoMana": "R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg?1681963138",
+      "resumo": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+      "detalhes": {
+        "artista": "Simon Dominic",
+        "set": "Modern Horizons 2",
+        "numero": "138",
+        "texto": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+        "formato": "Modern, Vintage, Commander",
+        "poder": "2",
+        "resistencia": "1"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg?1681963138"
+        }
+      ],
+      "importedAt": "2025-12-01T00:50:43.505Z",
+      "set_code": "mh2",
+      "id": 12
+    },
+    {
+      "nome": "Jace, the Mind Sculptor",
+      "preco": "$17.52",
+      "descricao": "Legendary Planeswalker — Jace",
+      "custoMana": "2UU",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg?1598304029",
+      "resumo": "+2: Look at the top card of target player's library. You may put that card on the bottom of that player's library.\n0: Draw three cards, then put two cards from your hand on top of your library in any order.\n−1: Return target creature to its owner's hand.\n−12: Exile all cards from target player's library, then that player shuffles their hand into their library.",
+      "detalhes": {
+        "artista": "Jason Chan",
+        "set": "Double Masters",
+        "numero": "56",
+        "texto": "+2: Look at the top card of target player's library. You may put that card on the bottom of that player's library.\n0: Draw three cards, then put two cards from your hand on top of your library in any order.\n−1: Return target creature to its owner's hand.\n−12: Exile all cards from target player's library, then that player shuffles their hand into their library.",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "lealdade": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg?1598304029"
+        }
+      ],
+      "importedAt": "2025-12-01T01:03:23.147Z",
+      "set_code": "2xm",
+      "id": 15
+    },
+    {
+      "nome": "Black Lotus",
+      "preco": "—",
+      "descricao": "Artifact",
+      "custoMana": "0",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Bonus",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/d/bd8fa327-dd41-4737-8f19-2cf5eb1f7cdd.jpg?1614638838",
+      "resumo": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "detalhes": {
+        "artista": "Chris Rahn",
+        "set": "Vintage Masters",
+        "numero": "4",
+        "texto": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+        "formato": "Vintage"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/d/bd8fa327-dd41-4737-8f19-2cf5eb1f7cdd.jpg?1614638838"
+        }
+      ],
+      "importedAt": "2025-12-01T01:33:42.901Z",
+      "set_code": "vma",
+      "id": 16
+    },
+    {
+      "nome": "Island",
+      "preco": "$0.07",
+      "descricao": "Basic Land — Island",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/2/a2e22347-f0cb-4cfd-88a3-4f46a16e4946.jpg?1764122056",
+      "resumo": "({T}: Add {U}.)",
+      "detalhes": {
+        "artista": "Maojin Lee",
+        "set": "Avatar: The Last Airbender",
+        "numero": "283",
+        "texto": "({T}: Add {U}.)",
+        "formato": "Standard, Pioneer, Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/2/a2e22347-f0cb-4cfd-88a3-4f46a16e4946.jpg?1764122056"
+        }
+      ],
+      "importedAt": "2025-12-01T01:33:42.929Z",
+      "set_code": "tla",
+      "id": 17
+    },
+    {
+      "nome": "Mountain",
+      "preco": "$0.08",
+      "descricao": "Basic Land — Mountain",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/4/c44f81ca-f72f-445c-8901-3a894a2a47f9.jpg?1764122068",
+      "resumo": "({T}: Add {R}.)",
+      "detalhes": {
+        "artista": "Salvatorre Zee Yazzie",
+        "set": "Avatar: The Last Airbender",
+        "numero": "285",
+        "texto": "({T}: Add {R}.)",
+        "formato": "Standard, Pioneer, Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/4/c44f81ca-f72f-445c-8901-3a894a2a47f9.jpg?1764122068"
+        }
+      ],
+      "importedAt": "2025-12-01T01:33:43.644Z",
+      "set_code": "tla",
+      "id": 18
+    },
+    {
+      "nome": "Altar of Dementia",
+      "preco": "$10.43",
+      "descricao": "Artifact",
+      "custoMana": "2",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/1/6/169356e0-46dc-4096-8e66-36726454f104.jpg?1562202433",
+      "resumo": "Sacrifice a creature: Target player mills cards equal to the sacrificed creature's power.",
+      "detalhes": {
+        "artista": "Brom",
+        "set": "Modern Horizons",
+        "numero": "218",
+        "texto": "Sacrifice a creature: Target player mills cards equal to the sacrificed creature's power.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/1/6/169356e0-46dc-4096-8e66-36726454f104.jpg?1562202433"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:26.493Z",
+      "set_code": "mh1",
+      "id": 19
+    },
+    {
+      "nome": "Anger",
+      "preco": "$1.55",
+      "descricao": "Creature — Incarnation",
+      "custoMana": "3R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/0/c/0c7ce363-3f57-49ed-b89a-f12bb5227ab4.jpg?1631586892",
+      "resumo": "Haste\nAs long as this card is in your graveyard and you control a Mountain, creatures you control have haste.",
+      "detalhes": {
+        "artista": "Svetlin Velinov",
+        "set": "Forgotten Realms Commander",
+        "numero": "113",
+        "texto": "Haste\nAs long as this card is in your graveyard and you control a Mountain, creatures you control have haste.",
+        "formato": "Legacy, Vintage, Commander, Modern",
+        "poder": "2",
+        "resistencia": "2"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/0/c/0c7ce363-3f57-49ed-b89a-f12bb5227ab4.jpg?1631586892"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:26.519Z",
+      "set_code": "afc",
+      "id": 20
+    },
+    {
+      "nome": "Animate Dead",
+      "preco": "$7.60",
+      "descricao": "Enchantment — Aura",
+      "custoMana": "1B",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/1/4/1489943b-c010-488e-9c9d-87f4af67a4e4.jpg?1706240754",
+      "resumo": "Enchant creature card in a graveyard\nWhen this Aura enters, if it's on the battlefield, it loses \"enchant creature card in a graveyard\" and gains \"enchant creature put onto the battlefield with this Aura.\" Return enchanted creature card to the battlefield under your control and attach this Aura to it. When this Aura leaves the battlefield, that creature's controller sacrifices it.\nEnchanted creature gets -1/-0.",
+      "detalhes": {
+        "artista": "Anthony Jones",
+        "set": "Murders at Karlov Manor Commander",
+        "numero": "125",
+        "texto": "Enchant creature card in a graveyard\nWhen this Aura enters, if it's on the battlefield, it loses \"enchant creature card in a graveyard\" and gains \"enchant creature put onto the battlefield with this Aura.\" Return enchanted creature card to the battlefield under your control and attach this Aura to it. When this Aura leaves the battlefield, that creature's controller sacrifices it.\nEnchanted creature gets -1/-0.",
+        "formato": "Legacy, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/1/4/1489943b-c010-488e-9c9d-87f4af67a4e4.jpg?1706240754"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:26.953Z",
+      "set_code": "mkc",
+      "id": 21
+    },
+    {
+      "nome": "Arcane Denial",
+      "preco": "$1.93",
+      "descricao": "Instant",
+      "custoMana": "1U",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/9/b/9b3f47a9-65fb-4b53-8e52-1c4b678b5841.jpg?1726284627",
+      "resumo": "Counter target spell. Its controller may draw up to two cards at the beginning of the next turn's upkeep.\nYou draw a card at the beginning of the next turn's upkeep.",
+      "detalhes": {
+        "artista": "Xi Zhang",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "110",
+        "texto": "Counter target spell. Its controller may draw up to two cards at the beginning of the next turn's upkeep.\nYou draw a card at the beginning of the next turn's upkeep.",
+        "formato": "Legacy, Pauper, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/9/b/9b3f47a9-65fb-4b53-8e52-1c4b678b5841.jpg?1726284627"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:27.403Z",
+      "set_code": "dsc",
+      "id": 22
+    },
+    {
+      "nome": "Arcane Signet",
+      "preco": "$0.40",
+      "descricao": "Artifact",
+      "custoMana": "2",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/3/d/3d994115-378d-4685-a5dc-e448831da434.jpg?1755356098",
+      "resumo": "{T}: Add one mana of any color in your commander's color identity.",
+      "detalhes": {
+        "artista": "Constantin Marin",
+        "set": "Edge of Eternities Commander",
+        "numero": "53",
+        "texto": "{T}: Add one mana of any color in your commander's color identity.",
+        "formato": "Pioneer, Modern, Legacy, Pauper, Vintage, Commander, Standard"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/3/d/3d994115-378d-4685-a5dc-e448831da434.jpg?1755356098"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:27.831Z",
+      "set_code": "eoc",
+      "id": 23
+    },
+    {
+      "nome": "Arena of Glory",
+      "preco": "$9.68",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/d/d/dd148edc-9e43-41aa-bb50-f912115d3e72.jpg?1717047864",
+      "resumo": "This land enters tapped unless you control a Mountain.\n{T}: Add {R}.\n{R}, {T}, Exert this land: Add {R}{R}. If that mana is spent on a creature spell, it gains haste until end of turn. (An exerted permanent won't untap during your next untap step.)",
+      "detalhes": {
+        "artista": "Jorge Jacinto",
+        "set": "Modern Horizons 3",
+        "numero": "215",
+        "texto": "This land enters tapped unless you control a Mountain.\n{T}: Add {R}.\n{R}, {T}, Exert this land: Add {R}{R}. If that mana is spent on a creature spell, it gains haste until end of turn. (An exerted permanent won't untap during your next untap step.)",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/d/d/dd148edc-9e43-41aa-bb50-f912115d3e72.jpg?1717047864"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:28.288Z",
+      "set_code": "mh3",
+      "id": 24
+    },
+    {
+      "nome": "Astral Dragon",
+      "preco": "$13.47",
+      "descricao": "Creature — Dragon",
+      "custoMana": "6UU",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/6/7/670fbc63-4c9b-4e57-b53e-4ca4d7a224ba.jpg?1674140837",
+      "resumo": "Flying\nProject Image — When this creature enters, create two tokens that are copies of target noncreature permanent, except they're 3/3 Dragon creatures in addition to their other types, and they have flying.",
+      "detalhes": {
+        "artista": "Anastasia Ovchinnikova",
+        "set": "Commander Legends: Battle for Baldur's Gate",
+        "numero": "664",
+        "texto": "Flying\nProject Image — When this creature enters, create two tokens that are copies of target noncreature permanent, except they're 3/3 Dragon creatures in addition to their other types, and they have flying.",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "4",
+        "resistencia": "4"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/6/7/670fbc63-4c9b-4e57-b53e-4ca4d7a224ba.jpg?1674140837"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:28.742Z",
+      "set_code": "clb",
+      "id": 25
+    },
+    {
+      "nome": "Auton Soldier",
+      "preco": "$5.67",
+      "descricao": "Artifact Creature — Alien Soldier",
+      "custoMana": "4UU",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/4/c/4cc35b82-a233-4460-968e-d90980fb2074.jpg?1717873693",
+      "resumo": "You may have this creature enter as a copy of any creature on the battlefield, except it isn't legendary, is an artifact in addition to its other types, and has myriad. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)",
+      "detalhes": {
+        "artista": "Greg Opalinski",
+        "set": "Doctor Who",
+        "numero": "36",
+        "texto": "You may have this creature enter as a copy of any creature on the battlefield, except it isn't legendary, is an artifact in addition to its other types, and has myriad. (Whenever it attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "0",
+        "resistencia": "0"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/c/4cc35b82-a233-4460-968e-d90980fb2074.jpg?1717873693"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:29.142Z",
+      "set_code": "who",
+      "id": 26
+    },
+    {
+      "nome": "Beacon of Unrest",
+      "preco": "$0.31",
+      "descricao": "Sorcery",
+      "custoMana": "3BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/0/6/06bd199b-1855-4208-8bf7-8930e91ab139.jpg?1598304450",
+      "resumo": "Put target artifact or creature card from a graveyard onto the battlefield under your control. Shuffle Beacon of Unrest into its owner's library.",
+      "detalhes": {
+        "artista": "Joseph Meehan",
+        "set": "Double Masters",
+        "numero": "77",
+        "texto": "Put target artifact or creature card from a graveyard onto the battlefield under your control. Shuffle Beacon of Unrest into its owner's library.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/0/6/06bd199b-1855-4208-8bf7-8930e91ab139.jpg?1598304450"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:29.582Z",
+      "set_code": "2xm",
+      "id": 27
+    },
+    {
+      "nome": "Big Score",
+      "preco": "$0.53",
+      "descricao": "Instant",
+      "custoMana": "3R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/0/c0b2deb2-b198-4d79-8cef-5b8a2577c992.jpg?1743206622",
+      "resumo": "As an additional cost to cast this spell, discard a card.\nDraw two cards and create two Treasure tokens. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+      "detalhes": {
+        "artista": "Gaboleps",
+        "set": "Tarkir: Dragonstorm Commander",
+        "numero": "206",
+        "texto": "As an additional cost to cast this spell, discard a card.\nDraw two cards and create two Treasure tokens. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+        "formato": "Pioneer, Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/0/c0b2deb2-b198-4d79-8cef-5b8a2577c992.jpg?1743206622"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:30.017Z",
+      "set_code": "tdc",
+      "id": 28
+    },
+    {
+      "nome": "Bitter Reunion",
+      "preco": "$0.44",
+      "descricao": "Enchantment",
+      "custoMana": "1R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/4/e/4ef0b4dc-5a15-4de6-9c27-0e21148c0797.jpg?1712354382",
+      "resumo": "When this enchantment enters, you may discard a card. If you do, draw two cards.\n{1}, Sacrifice this enchantment: Creatures you control gain haste until end of turn.",
+      "detalhes": {
+        "artista": "Jake Murray",
+        "set": "Outlaws of Thunder Junction Commander",
+        "numero": "156",
+        "texto": "When this enchantment enters, you may discard a card. If you do, draw two cards.\n{1}, Sacrifice this enchantment: Creatures you control gain haste until end of turn.",
+        "formato": "Pioneer, Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/e/4ef0b4dc-5a15-4de6-9c27-0e21148c0797.jpg?1712354382"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:30.452Z",
+      "set_code": "otc",
+      "id": 29
+    },
+    {
+      "nome": "Blasphemous Act",
+      "preco": "$1.46",
+      "descricao": "Sorcery",
+      "custoMana": "8R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/f/b/fbeeb7d0-cda8-414b-82d3-a83f1883bdd2.jpg?1752944720",
+      "resumo": "This spell costs {1} less to cast for each creature on the battlefield.\nBlasphemous Act deals 13 damage to each creature.",
+      "detalhes": {
+        "artista": "Daarken",
+        "set": "Edge of Eternities Commander",
+        "numero": "86",
+        "texto": "This spell costs {1} less to cast for each creature on the battlefield.\nBlasphemous Act deals 13 damage to each creature.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/f/b/fbeeb7d0-cda8-414b-82d3-a83f1883bdd2.jpg?1752944720"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:30.854Z",
+      "set_code": "eoc",
+      "id": 30
+    },
+    {
+      "nome": "Blood Crypt",
+      "preco": "$21.00",
+      "descricao": "Land — Swamp Mountain",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/6/d/6da63cc5-4624-4491-abd9-9b600c3fefe2.jpg?1759144844",
+      "resumo": "({T}: Add {B} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "detalhes": {
+        "artista": "Adam Paquette",
+        "set": "Lorwyn Eclipsed",
+        "numero": "262",
+        "texto": "({T}: Add {B} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/6/d/6da63cc5-4624-4491-abd9-9b600c3fefe2.jpg?1759144844"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:31.277Z",
+      "set_code": "ecl",
+      "id": 31
+    },
+    {
+      "nome": "Bloodstained Mire",
+      "preco": "$13.97",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg?1717012950",
+      "resumo": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle.",
+      "detalhes": {
+        "artista": "Bruce Brenneise",
+        "set": "Modern Horizons 3",
+        "numero": "216",
+        "texto": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/5/7/579743fe-f71e-4cb2-8629-d6b02ed1591d.jpg?1717012950"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:31.694Z",
+      "set_code": "mh3",
+      "id": 32
+    },
+    {
+      "nome": "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift",
+      "preco": "$1.49",
+      "descricao": "Legendary Artifact // Legendary Land — Cave",
+      "custoMana": "2R",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/d/6/d61d8895-7f2e-4c77-951f-4f1a49e96f57.jpg?1699044234",
+      "resumo": "When Brass's Tunnel-Grinder enters, discard any number of cards, then draw that many cards plus one.\nAt the beginning of your end step, if you descended this turn, put a bore counter on Brass's Tunnel-Grinder. Then if there are three or more bore counters on it, remove those counters and transform it. (You descended if a permanent card was put into your graveyard from anywhere.)\n(Transforms from Brass's Tunnel-Grinder.)\n{T}: Add {R}.\nWhenever you cast a permanent spell using mana produced by Tecutlan, discover X, where X is that spell's mana value.",
+      "detalhes": {
+        "artista": "Cristi Balanescu",
+        "set": "The Lost Caverns of Ixalan",
+        "numero": "135",
+        "texto": "When Brass's Tunnel-Grinder enters, discard any number of cards, then draw that many cards plus one.\nAt the beginning of your end step, if you descended this turn, put a bore counter on Brass's Tunnel-Grinder. Then if there are three or more bore counters on it, remove those counters and transform it. (You descended if a permanent card was put into your graveyard from anywhere.)\n(Transforms from Brass's Tunnel-Grinder.)\n{T}: Add {R}.\nWhenever you cast a permanent spell using mana produced by Tecutlan, discover X, where X is that spell's mana value.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/d/6/d61d8895-7f2e-4c77-951f-4f1a49e96f57.jpg?1699044234"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:32.242Z",
+      "set_code": "lci",
+      "id": 33
+    },
+    {
+      "nome": "Breach the Multiverse",
+      "preco": "$5.73",
+      "descricao": "Sorcery",
+      "custoMana": "5BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/d/a/daf51a76-7a57-4462-ae18-a19e817e49e5.jpg?1682203621",
+      "resumo": "Each player mills ten cards. For each player, choose a creature or planeswalker card in that player's graveyard. Put those cards onto the battlefield under your control. Then each creature you control becomes a Phyrexian in addition to its other types.",
+      "detalhes": {
+        "artista": "Liiga Smilshkalne",
+        "set": "March of the Machine",
+        "numero": "94",
+        "texto": "Each player mills ten cards. For each player, choose a creature or planeswalker card in that player's graveyard. Put those cards onto the battlefield under your control. Then each creature you control becomes a Phyrexian in addition to its other types.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/d/a/daf51a76-7a57-4462-ae18-a19e817e49e5.jpg?1682203621"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:32.689Z",
+      "set_code": "mom",
+      "id": 34
+    },
+    {
+      "nome": "Collector's Vault",
+      "preco": "$0.85",
+      "descricao": "Artifact",
+      "custoMana": "2",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/9/6/967a4f27-8cd6-437d-8c05-8aedbc7ddc4b.jpg?1692939859",
+      "resumo": "{2}, {T}: Draw a card, then discard a card. Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+      "detalhes": {
+        "artista": "Artur Nakhodkin",
+        "set": "Wilds of Eldraine",
+        "numero": "244",
+        "texto": "{2}, {T}: Draw a card, then discard a card. Create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/9/6/967a4f27-8cd6-437d-8c05-8aedbc7ddc4b.jpg?1692939859"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:33.115Z",
+      "set_code": "woe",
+      "id": 35
+    },
+    {
+      "nome": "Command Tower",
+      "preco": "$0.21",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/8/5/85eb4b03-305b-45a4-82e5-5fcd586cc744.jpg?1755356081",
+      "resumo": "{T}: Add one mana of any color in your commander's color identity.",
+      "detalhes": {
+        "artista": "Constantin Marin",
+        "set": "Edge of Eternities Commander",
+        "numero": "59",
+        "texto": "{T}: Add one mana of any color in your commander's color identity.",
+        "formato": "Pioneer, Modern, Legacy, Pauper, Vintage, Commander, Standard"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/8/5/85eb4b03-305b-45a4-82e5-5fcd586cc744.jpg?1755356081"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:33.645Z",
+      "set_code": "eoc",
+      "id": 36
+    },
+    {
+      "nome": "Cruelclaw's Heist",
+      "preco": "$0.32",
+      "descricao": "Sorcery",
+      "custoMana": "BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/a/cab4539a-0157-4cbe-b50f-6e2575df74e9.jpg?1721426377",
+      "resumo": "Gift a card (You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects.)\nTarget opponent reveals their hand. You choose a nonland card from it. Exile that card. If the gift was promised, you may cast that card for as long as it remains exiled, and mana of any type can be spent to cast it.",
+      "detalhes": {
+        "artista": "Brian Valeza",
+        "set": "Bloomburrow",
+        "numero": "88",
+        "texto": "Gift a card (You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects.)\nTarget opponent reveals their hand. You choose a nonland card from it. Exile that card. If the gift was promised, you may cast that card for as long as it remains exiled, and mana of any type can be spent to cast it.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/a/cab4539a-0157-4cbe-b50f-6e2575df74e9.jpg?1721426377"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:34.068Z",
+      "set_code": "blb",
+      "id": 37
+    },
+    {
+      "nome": "Cursed Mirror",
+      "preco": "$1.71",
+      "descricao": "Artifact",
+      "custoMana": "2R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/6/7/6768daa5-41b0-49e1-b71a-63f733b4dc3d.jpg?1717013662",
+      "resumo": "{T}: Add {R}.\nAs this artifact enters, you may have it become a copy of any creature on the battlefield until end of turn, except it has haste.",
+      "detalhes": {
+        "artista": "David Gaillet",
+        "set": "Modern Horizons 3",
+        "numero": "279",
+        "texto": "{T}: Add {R}.\nAs this artifact enters, you may have it become a copy of any creature on the battlefield until end of turn, except it has haste.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/6/7/6768daa5-41b0-49e1-b71a-63f733b4dc3d.jpg?1717013662"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:34.493Z",
+      "set_code": "mh3",
+      "id": 38
+    },
+    {
+      "nome": "Cyclonic Rift",
+      "preco": "$38.48",
+      "descricao": "Instant",
+      "custoMana": "1U",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1702429366",
+      "resumo": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+      "detalhes": {
+        "artista": "Isis",
+        "set": "Ravnica Remastered",
+        "numero": "40",
+        "texto": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1702429366"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:34.926Z",
+      "set_code": "rvr",
+      "id": 39
+    },
+    {
+      "nome": "Decree of Pain",
+      "preco": "$0.19",
+      "descricao": "Sorcery",
+      "custoMana": "6BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/d/bd594aeb-f5cc-4435-8ea8-c35c5824b58c.jpg?1726284782",
+      "resumo": "Destroy all creatures. They can't be regenerated. Draw a card for each creature destroyed this way.\nCycling {3}{B}{B} ({3}{B}{B}, Discard this card: Draw a card.)\nWhen you cycle this card, all creatures get -2/-2 until end of turn.",
+      "detalhes": {
+        "artista": "Mathias Kollros",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "136",
+        "texto": "Destroy all creatures. They can't be regenerated. Draw a card for each creature destroyed this way.\nCycling {3}{B}{B} ({3}{B}{B}, Discard this card: Draw a card.)\nWhen you cycle this card, all creatures get -2/-2 until end of turn.",
+        "formato": "Legacy, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/d/bd594aeb-f5cc-4435-8ea8-c35c5824b58c.jpg?1726284782"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:35.376Z",
+      "set_code": "dsc",
+      "id": 40
+    },
+    {
+      "nome": "Dimir Aqueduct",
+      "preco": "$0.19",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/8/4/84bf9d60-64b8-4209-acfe-e07eefc6bf1f.jpg?1726285390",
+      "resumo": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {U}{B}.",
+      "detalhes": {
+        "artista": "John Avon",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "270",
+        "texto": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {U}{B}.",
+        "formato": "Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/8/4/84bf9d60-64b8-4209-acfe-e07eefc6bf1f.jpg?1726285390"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:35.827Z",
+      "set_code": "dsc",
+      "id": 41
+    },
+    {
+      "nome": "Drowned Catacomb",
+      "preco": "$1.78",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/0/7/07b4a6dd-0e2f-43be-93c6-7578c34a9443.jpg?1712354997",
+      "resumo": "This land enters tapped unless you control an Island or a Swamp.\n{T}: Add {U} or {B}.",
+      "detalhes": {
+        "artista": "Jung Park",
+        "set": "Outlaws of Thunder Junction Commander",
+        "numero": "290",
+        "texto": "This land enters tapped unless you control an Island or a Swamp.\n{T}: Add {U} or {B}.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/0/7/07b4a6dd-0e2f-43be-93c6-7578c34a9443.jpg?1712354997"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:36.245Z",
+      "set_code": "otc",
+      "id": 42
+    },
+    {
+      "nome": "Emry, Lurker of the Loch",
+      "preco": "$0.61",
+      "descricao": "Legendary Creature — Merfolk Wizard",
+      "custoMana": "2U",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1752944590",
+      "resumo": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Emry enters, mill four cards.\n{T}: Choose target artifact card in your graveyard. You may cast that card this turn. (You still pay its costs. Timing rules still apply.)",
+      "detalhes": {
+        "artista": "Livia Prima",
+        "set": "Edge of Eternities Commander",
+        "numero": "71",
+        "texto": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Emry enters, mill four cards.\n{T}: Choose target artifact card in your graveyard. You may cast that card this turn. (You still pay its costs. Timing rules still apply.)",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "1",
+        "resistencia": "2"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1752944590"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:36.420Z",
+      "set_code": "eoc",
+      "id": 43
+    },
+    {
+      "nome": "Exotic Orchard",
+      "preco": "$0.21",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/e/8/e86174cd-0291-4fca-8e22-2d2b6f921460.jpg?1752945319",
+      "resumo": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+      "detalhes": {
+        "artista": "Steven Belledin",
+        "set": "Edge of Eternities Commander",
+        "numero": "159",
+        "texto": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/e/8/e86174cd-0291-4fca-8e22-2d2b6f921460.jpg?1752945319"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:37.073Z",
+      "set_code": "eoc",
+      "id": 44
+    },
+    {
+      "nome": "Faithless Looting",
+      "preco": "$0.23",
+      "descricao": "Sorcery",
+      "custoMana": "R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/4/c43aeb5a-8bdc-4aa9-89d1-156f97ac38aa.jpg?1743206665",
+      "resumo": "Draw two cards, then discard two cards.\nFlashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+      "detalhes": {
+        "artista": "Gabor Szikszai",
+        "set": "Tarkir: Dragonstorm Commander",
+        "numero": "213",
+        "texto": "Draw two cards, then discard two cards.\nFlashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+        "formato": "Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/4/c43aeb5a-8bdc-4aa9-89d1-156f97ac38aa.jpg?1743206665"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:37.521Z",
+      "set_code": "tdc",
+      "id": 45
+    },
+    {
+      "nome": "Fear of Missing Out",
+      "preco": "$2.57",
+      "descricao": "Enchantment Creature — Nightmare",
+      "custoMana": "1R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/9/d/9d48aaff-46ab-411b-9456-171d4709f951.jpg?1726286354",
+      "resumo": "When this creature enters, discard a card, then draw a card.\nDelirium — Whenever this creature attacks for the first time each turn, if there are four or more card types among cards in your graveyard, untap target creature. After this phase, there is an additional combat phase.",
+      "detalhes": {
+        "artista": "John Stanko",
+        "set": "Duskmourn: House of Horror",
+        "numero": "136",
+        "texto": "When this creature enters, discard a card, then draw a card.\nDelirium — Whenever this creature attacks for the first time each turn, if there are four or more card types among cards in your graveyard, untap target creature. After this phase, there is an additional combat phase.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "2",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/9/d/9d48aaff-46ab-411b-9456-171d4709f951.jpg?1726286354"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:37.973Z",
+      "set_code": "dsk",
+      "id": 46
+    },
+    {
+      "nome": "Frostcliff Siege",
+      "preco": "$1.67",
+      "descricao": "Enchantment",
+      "custoMana": "1UR",
+      "cores": [
+        "vermelho",
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/7/a750aabb-9788-494a-841f-bf75717970a7.jpg?1743204732",
+      "resumo": "As this enchantment enters, choose Jeskai or Temur.\n• Jeskai — Whenever one or more creatures you control deal combat damage to a player, draw a card.\n• Temur — Creatures you control get +1/+0 and have trample and haste.",
+      "detalhes": {
+        "artista": "Dan Murayama Scott",
+        "set": "Tarkir: Dragonstorm",
+        "numero": "187",
+        "texto": "As this enchantment enters, choose Jeskai or Temur.\n• Jeskai — Whenever one or more creatures you control deal combat damage to a player, draw a card.\n• Temur — Creatures you control get +1/+0 and have trample and haste.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/7/a750aabb-9788-494a-841f-bf75717970a7.jpg?1743204732"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:38.416Z",
+      "set_code": "tdm",
+      "id": 47
+    },
+    {
+      "nome": "Geier Reach Sanitarium",
+      "preco": "$0.52",
+      "descricao": "Legendary Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/4/b/4b9c92f0-4242-4a3e-9ede-6a4935f5c75d.jpg?1698988588",
+      "resumo": "{T}: Add {C}.\n{2}, {T}: Each player draws a card, then discards a card.",
+      "detalhes": {
+        "artista": "Cliff Childs",
+        "set": "The Lost Caverns of Ixalan Commander",
+        "numero": "335",
+        "texto": "{T}: Add {C}.\n{2}, {T}: Each player draws a card, then discards a card.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/b/4b9c92f0-4242-4a3e-9ede-6a4935f5c75d.jpg?1698988588"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:38.961Z",
+      "set_code": "lcc",
+      "id": 48
+    },
+    {
+      "nome": "Glimpse the Impossible",
+      "preco": "$0.13",
+      "descricao": "Sorcery",
+      "custoMana": "2R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/1/3/133ad0dd-5b61-4c38-9264-0b0e75b95d95.jpg?1717012201",
+      "resumo": "Exile the top three cards of your library. You may play those cards this turn. At the beginning of the next end step, if any of those cards remain exiled, put them into your graveyard, then create a 0/1 colorless Eldrazi Spawn creature token for each card put into your graveyard this way. Those tokens have \"Sacrifice this token: Add {C}.\"",
+      "detalhes": {
+        "artista": "Justine Jones",
+        "set": "Modern Horizons 3",
+        "numero": "124",
+        "texto": "Exile the top three cards of your library. You may play those cards this turn. At the beginning of the next end step, if any of those cards remain exiled, put them into your graveyard, then create a 0/1 colorless Eldrazi Spawn creature token for each card put into your graveyard this way. Those tokens have \"Sacrifice this token: Add {C}.\"",
+        "formato": "Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/1/3/133ad0dd-5b61-4c38-9264-0b0e75b95d95.jpg?1717012201"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:39.392Z",
+      "set_code": "mh3",
+      "id": 49
+    },
+    {
+      "nome": "Gravebreaker Lamia",
+      "preco": "$0.46",
+      "descricao": "Enchantment Creature — Snake Lamia",
+      "custoMana": "4B",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/4/0/408a2073-d068-44bc-b596-5a3a3a446ee1.jpg?1581479797",
+      "resumo": "Lifelink\nWhen this creature enters, search your library for a card, put it into your graveyard, then shuffle.\nSpells you cast from your graveyard cost {1} less to cast.",
+      "detalhes": {
+        "artista": "Lius Lasahido",
+        "set": "Theros Beyond Death",
+        "numero": "98",
+        "texto": "Lifelink\nWhen this creature enters, search your library for a card, put it into your graveyard, then shuffle.\nSpells you cast from your graveyard cost {1} less to cast.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "4",
+        "resistencia": "4"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/0/408a2073-d068-44bc-b596-5a3a3a446ee1.jpg?1581479797"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:39.844Z",
+      "set_code": "thb",
+      "id": 50
+    },
+    {
+      "nome": "Gyruda, Doom of Depths",
+      "preco": "$0.43",
+      "descricao": "Legendary Creature — Demon Kraken",
+      "custoMana": "4U/BU/B",
+      "cores": [
+        "preto",
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/9/7/97eb1804-6fd8-4917-af36-87fdfce39d3a.jpg?1591228372",
+      "resumo": "Companion — Your starting deck contains only cards with even mana values. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nWhen Gyruda enters, each player mills four cards. Put a creature card with an even mana value from among the milled cards onto the battlefield under your control.",
+      "detalhes": {
+        "artista": "Tyler Jacobson",
+        "set": "Ikoria: Lair of Behemoths",
+        "numero": "221",
+        "texto": "Companion — Your starting deck contains only cards with even mana values. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)\nWhen Gyruda enters, each player mills four cards. Put a creature card with an even mana value from among the milled cards onto the battlefield under your control.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "6",
+        "resistencia": "6"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/9/7/97eb1804-6fd8-4917-af36-87fdfce39d3a.jpg?1591228372"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:40.409Z",
+      "set_code": "iko",
+      "id": 51
+    },
+    {
+      "nome": "Hellkite Tyrant",
+      "preco": "$4.25",
+      "descricao": "Creature — Dragon",
+      "custoMana": "4RR",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/7/a7cb4100-1696-4393-8f1f-634018e0b78f.jpg?1733170320",
+      "resumo": "Flying, trample\nWhenever this creature deals combat damage to a player, gain control of all artifacts that player controls.\nAt the beginning of your upkeep, if you control twenty or more artifacts, you win the game.",
+      "detalhes": {
+        "artista": "Aleksi Briclot",
+        "set": "The List",
+        "numero": "RVR-111",
+        "texto": "Flying, trample\nWhenever this creature deals combat damage to a player, gain control of all artifacts that player controls.\nAt the beginning of your upkeep, if you control twenty or more artifacts, you win the game.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "6",
+        "resistencia": "5"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/7/a7cb4100-1696-4393-8f1f-634018e0b78f.jpg?1733170320"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:40.815Z",
+      "set_code": "plst",
+      "id": 52
+    },
+    {
+      "nome": "Incarnation Technique",
+      "preco": "$7.76",
+      "descricao": "Sorcery",
+      "custoMana": "4B",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/9/6/9655deda-f02b-47a0-89a3-2904b11b84aa.jpg?1625191710",
+      "resumo": "Demonstrate (When you cast this spell, you may copy it. If you do, choose an opponent to also copy it.)\nMill five cards, then return a creature card from your graveyard to the battlefield.",
+      "detalhes": {
+        "artista": "Alexander Mokhov",
+        "set": "Commander 2021",
+        "numero": "41",
+        "texto": "Demonstrate (When you cast this spell, you may copy it. If you do, choose an opponent to also copy it.)\nMill five cards, then return a creature card from your graveyard to the battlefield.",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/9/6/9655deda-f02b-47a0-89a3-2904b11b84aa.jpg?1625191710"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:41.226Z",
+      "set_code": "c21",
+      "id": 53
+    },
+    {
+      "nome": "Isengard Unleashed",
+      "preco": "$1.75",
+      "descricao": "Sorcery",
+      "custoMana": "2RRR",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/5/5/55b5cfd6-1e20-4950-815f-f6666d6aef24.jpg?1695346497",
+      "resumo": "Damage can't be prevented this turn. If a source you control would deal damage this turn to an opponent or a permanent an opponent controls, it deals triple that damage instead.\nFlashback {4}{R}{R}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+      "detalhes": {
+        "artista": "Jason Rainville",
+        "set": "Tales of Middle-earth Commander",
+        "numero": "495",
+        "texto": "Damage can't be prevented this turn. If a source you control would deal damage this turn to an opponent or a permanent an opponent controls, it deals triple that damage instead.\nFlashback {4}{R}{R}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/5/5/55b5cfd6-1e20-4950-815f-f6666d6aef24.jpg?1695346497"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:41.671Z",
+      "set_code": "ltc",
+      "id": 54
+    },
+    {
+      "nome": "It That Betrays",
+      "preco": "$10.94",
+      "descricao": "Creature — Eldrazi",
+      "custoMana": "12",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/a/ca08b369-783d-4fe4-8fc8-9cd595638550.jpg?1690003901",
+      "resumo": "Annihilator 2 (Whenever this creature attacks, defending player sacrifices two permanents of their choice.)\nWhenever an opponent sacrifices a nontoken permanent, put that card onto the battlefield under your control.",
+      "detalhes": {
+        "artista": "Alexander Mokhov",
+        "set": "Commander Masters",
+        "numero": "805",
+        "texto": "Annihilator 2 (Whenever this creature attacks, defending player sacrifices two permanents of their choice.)\nWhenever an opponent sacrifices a nontoken permanent, put that card onto the battlefield under your control.",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "11",
+        "resistencia": "11"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/a/ca08b369-783d-4fe4-8fc8-9cd595638550.jpg?1690003901"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:42.079Z",
+      "set_code": "cmm",
+      "id": 55
+    },
+    {
+      "nome": "Karlach, Fury of Avernus",
+      "preco": "$15.35",
+      "descricao": "Legendary Creature — Tiefling Barbarian",
+      "custoMana": "4R",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/7/7/775480ed-f574-40cb-bd9b-21102eaaff63.jpg?1674136654",
+      "resumo": "Whenever you attack, if it's the first combat phase of the turn, untap all attacking creatures. They gain first strike until end of turn. After this phase, there is an additional combat phase.\nChoose a Background (You can have a Background as a second commander.)",
+      "detalhes": {
+        "artista": "Billy Christian",
+        "set": "Commander Legends: Battle for Baldur's Gate",
+        "numero": "186",
+        "texto": "Whenever you attack, if it's the first combat phase of the turn, untap all attacking creatures. They gain first strike until end of turn. After this phase, there is an additional combat phase.\nChoose a Background (You can have a Background as a second commander.)",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "5",
+        "resistencia": "4"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/7/775480ed-f574-40cb-bd9b-21102eaaff63.jpg?1674136654"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:42.525Z",
+      "set_code": "clb",
+      "id": 56
+    },
+    {
+      "nome": "Living Death",
+      "preco": "$1.22",
+      "descricao": "Sorcery",
+      "custoMana": "3BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/4/a/4ac29c46-f8ee-42ba-a98c-d785ba65485e.jpg?1743206520",
+      "resumo": "Each player exiles all creature cards from their graveyard, then sacrifices all creatures they control, then puts all cards they exiled this way onto the battlefield.",
+      "detalhes": {
+        "artista": "Mark Winters",
+        "set": "Tarkir: Dragonstorm Commander",
+        "numero": "185",
+        "texto": "Each player exiles all creature cards from their graveyard, then sacrifices all creatures they control, then puts all cards they exiled this way onto the battlefield.",
+        "formato": "Legacy, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/a/4ac29c46-f8ee-42ba-a98c-d785ba65485e.jpg?1743206520"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:42.955Z",
+      "set_code": "tdc",
+      "id": 57
+    },
+    {
+      "nome": "Luxury Suite",
+      "preco": "$19.05",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/6/f/6fc5fc38-4054-4663-9061-df5455788c4a.jpg?1688006315",
+      "resumo": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {R}.",
+      "detalhes": {
+        "artista": "Titus Lunter",
+        "set": "Commander Legends: Battle for Baldur's Gate",
+        "numero": "355",
+        "texto": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {R}.",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/6/f/6fc5fc38-4054-4663-9061-df5455788c4a.jpg?1688006315"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:43.399Z",
+      "set_code": "clb",
+      "id": 58
+    },
+    {
+      "nome": "Massacre Wurm",
+      "preco": "—",
+      "descricao": "Creature — Phyrexian Wurm",
+      "custoMana": "3BBB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/3/9/39be2675-986c-4812-9448-99737e797671.jpg?1730572715",
+      "resumo": "When this creature enters, creatures your opponents control get -2/-2 until end of turn.\nWhenever a creature an opponent controls dies, that player loses 2 life.",
+      "detalhes": {
+        "artista": "Jason Chan",
+        "set": "Foundations",
+        "numero": "714",
+        "texto": "When this creature enters, creatures your opponents control get -2/-2 until end of turn.\nWhenever a creature an opponent controls dies, that player loses 2 life.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "6",
+        "resistencia": "5"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/3/9/39be2675-986c-4812-9448-99737e797671.jpg?1730572715"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:43.844Z",
+      "set_code": "fdn",
+      "id": 59
+    },
+    {
+      "nome": "Metamorphosis Fanatic",
+      "preco": "$2.88",
+      "descricao": "Creature — Human Cleric",
+      "custoMana": "4BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/1/6/16448d95-ee21-4def-b880-26f6f159c213.jpg?1726284146",
+      "resumo": "Lifelink\nWhen this creature enters, return up to one target creature card from your graveyard to the battlefield with a lifelink counter on it.\nMiracle {1}{B} (You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)",
+      "detalhes": {
+        "artista": "Andreas Zafiratos",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "21",
+        "texto": "Lifelink\nWhen this creature enters, return up to one target creature card from your graveyard to the battlefield with a lifelink counter on it.\nMiracle {1}{B} (You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "4",
+        "resistencia": "4"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/1/6/16448d95-ee21-4def-b880-26f6f159c213.jpg?1726284146"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:44.383Z",
+      "set_code": "dsc",
+      "id": 60
+    },
+    {
+      "nome": "Mikaeus, the Unhallowed",
+      "preco": "$10.27",
+      "descricao": "Legendary Creature — Zombie Cleric",
+      "custoMana": "3BBB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/c/bc1f42a2-fe11-45da-9552-069803b4068a.jpg?1689997308",
+      "resumo": "Intimidate (This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)\nWhenever a Human deals damage to you, destroy it.\nOther non-Human creatures you control get +1/+1 and have undying. (When a creature with undying dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)",
+      "detalhes": {
+        "artista": "Chris Rahn",
+        "set": "Commander Masters",
+        "numero": "173",
+        "texto": "Intimidate (This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)\nWhenever a Human deals damage to you, destroy it.\nOther non-Human creatures you control get +1/+1 and have undying. (When a creature with undying dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "5",
+        "resistencia": "5"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/c/bc1f42a2-fe11-45da-9552-069803b4068a.jpg?1689997308"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:44.796Z",
+      "set_code": "cmm",
+      "id": 61
+    },
+    {
+      "nome": "Moria Scavenger",
+      "preco": "$0.18",
+      "descricao": "Creature — Orc Rogue",
+      "custoMana": "1BR",
+      "cores": [
+        "preto",
+        "vermelho"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/e/a/ea926187-ac8e-4197-8fd4-ac6b8d818d83.jpg?1686964293",
+      "resumo": "Deathtouch, haste\n{T}, Discard a card: Draw a card. If the discarded card was a creature card, amass Orcs 1. (Put a +1/+1 counter on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first.)",
+      "detalhes": {
+        "artista": "Igor Krstic",
+        "set": "Tales of Middle-earth Commander",
+        "numero": "63",
+        "texto": "Deathtouch, haste\n{T}, Discard a card: Draw a card. If the discarded card was a creature card, amass Orcs 1. (Put a +1/+1 counter on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first.)",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "1",
+        "resistencia": "4"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/e/a/ea926187-ac8e-4197-8fd4-ac6b8d818d83.jpg?1686964293"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:45.208Z",
+      "set_code": "ltc",
+      "id": 62
+    },
+    {
+      "nome": "Morphic Pool",
+      "preco": "$16.92",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/4/8/48e40927-dd87-42ed-b805-0ae8ba81f5fb.jpg?1687998152",
+      "resumo": "This land enters tapped unless you have two or more opponents.\n{T}: Add {U} or {B}.",
+      "detalhes": {
+        "artista": "Chris Ostrowski",
+        "set": "Commander Legends: Battle for Baldur's Gate",
+        "numero": "357",
+        "texto": "This land enters tapped unless you have two or more opponents.\n{T}: Add {U} or {B}.",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/8/48e40927-dd87-42ed-b805-0ae8ba81f5fb.jpg?1687998152"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:45.642Z",
+      "set_code": "clb",
+      "id": 63
+    },
+    {
+      "nome": "Necromancy",
+      "preco": "$10.11",
+      "descricao": "Enchantment",
+      "custoMana": "2B",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/3/d/3dd34a1a-e76b-46ee-be8d-5f7f4a092648.jpg?1758104071",
+      "resumo": "You may cast this spell as though it had flash. If you cast it any time a sorcery couldn't have been cast, the controller of the permanent it becomes sacrifices it at the beginning of the next cleanup step.\nWhen this enchantment enters, if it's on the battlefield, it becomes an Aura with \"enchant creature put onto the battlefield with Necromancy.\" Put target creature card from a graveyard onto the battlefield under your control and attach this enchantment to it. When this enchantment leaves the battlefield, that creature's controller sacrifices it.",
+      "detalhes": {
+        "artista": "Bastien L. Deharme",
+        "set": "Murders at Karlov Manor Commander",
+        "numero": "131",
+        "texto": "You may cast this spell as though it had flash. If you cast it any time a sorcery couldn't have been cast, the controller of the permanent it becomes sacrifices it at the beginning of the next cleanup step.\nWhen this enchantment enters, if it's on the battlefield, it becomes an Aura with \"enchant creature put onto the battlefield with Necromancy.\" Put target creature card from a graveyard onto the battlefield under your control and attach this enchantment to it. When this enchantment leaves the battlefield, that creature's controller sacrifices it.",
+        "formato": "Legacy, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/3/d/3dd34a1a-e76b-46ee-be8d-5f7f4a092648.jpg?1758104071"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:46.037Z",
+      "set_code": "mkc",
+      "id": 64
+    },
+    {
+      "nome": "Nezahal, Primal Tide",
+      "preco": "$7.45",
+      "descricao": "Legendary Creature — Elder Dinosaur",
+      "custoMana": "5UU",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/9/a959b40d-dd8c-49d8-8003-744d0c877b04.jpg?1608912140",
+      "resumo": "This spell can't be countered.\nYou have no maximum hand size.\nWhenever an opponent casts a noncreature spell, draw a card.\nDiscard three cards: Exile Nezahal. Return it to the battlefield tapped under its owner's control at the beginning of the next end step.",
+      "detalhes": {
+        "artista": "Sam Burley",
+        "set": "Commander Legends",
+        "numero": "401",
+        "texto": "This spell can't be countered.\nYou have no maximum hand size.\nWhenever an opponent casts a noncreature spell, draw a card.\nDiscard three cards: Exile Nezahal. Return it to the battlefield tapped under its owner's control at the beginning of the next end step.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "7",
+        "resistencia": "7"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/9/a959b40d-dd8c-49d8-8003-744d0c877b04.jpg?1608912140"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:46.444Z",
+      "set_code": "cmr",
+      "id": 65
+    },
+    {
+      "nome": "Otawara, Soaring City",
+      "preco": "$18.55",
+      "descricao": "Legendary Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1654568960",
+      "resumo": "{T}: Add {U}.\nChannel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner's hand. This ability costs {1} less to activate for each legendary creature you control.",
+      "detalhes": {
+        "artista": "Alayna Danner",
+        "set": "Kamigawa: Neon Dynasty",
+        "numero": "271",
+        "texto": "{T}: Add {U}.\nChannel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner's hand. This ability costs {1} less to activate for each legendary creature you control.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1654568960"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:46.883Z",
+      "set_code": "neo",
+      "id": 66
+    },
+    {
+      "nome": "Persist",
+      "preco": "$2.04",
+      "descricao": "Sorcery",
+      "custoMana": "1B",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/9/0/90f390c3-af1c-424f-9721-e26e9321e5a3.jpg?1626095831",
+      "resumo": "Return target nonlegendary creature card from your graveyard to the battlefield with a -1/-1 counter on it.",
+      "detalhes": {
+        "artista": "Milivoj Ćeran",
+        "set": "Modern Horizons 2",
+        "numero": "96",
+        "texto": "Return target nonlegendary creature card from your graveyard to the battlefield with a -1/-1 counter on it.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/9/0/90f390c3-af1c-424f-9721-e26e9321e5a3.jpg?1626095831"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:47.298Z",
+      "set_code": "mh2",
+      "id": 67
+    },
+    {
+      "nome": "Phyrexian Tower",
+      "preco": "$18.77",
+      "descricao": "Legendary Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/0/b/0b47f6d2-9f65-47a4-bfc4-15619befe53d.jpg?1717013848",
+      "resumo": "{T}: Add {C}.\n{T}, Sacrifice a creature: Add {B}{B}.",
+      "detalhes": {
+        "artista": "Martin de Diego Sádaba",
+        "set": "Modern Horizons 3",
+        "numero": "303",
+        "texto": "{T}: Add {C}.\n{T}, Sacrifice a creature: Add {B}{B}.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/0/b/0b47f6d2-9f65-47a4-bfc4-15619befe53d.jpg?1717013848"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:47.746Z",
+      "set_code": "mh3",
+      "id": 68
+    },
+    {
+      "nome": "Polluted Delta",
+      "preco": "$14.97",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg?1717013017",
+      "resumo": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Swamp card, put it onto the battlefield, then shuffle.",
+      "detalhes": {
+        "artista": "Chris Ostrowski",
+        "set": "Modern Horizons 3",
+        "numero": "224",
+        "texto": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Swamp card, put it onto the battlefield, then shuffle.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg?1717013017"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:48.345Z",
+      "set_code": "mh3",
+      "id": 69
+    },
+    {
+      "nome": "Prismari Command",
+      "preco": "$0.19",
+      "descricao": "Instant",
+      "custoMana": "1UR",
+      "cores": [
+        "vermelho",
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/1/5/15e291f4-068a-441c-8b43-05055199aca4.jpg?1743207195",
+      "resumo": "Choose two —\n• Prismari Command deals 2 damage to any target.\n• Target player draws two cards, then discards two cards.\n• Target player creates a Treasure token.\n• Destroy target artifact.",
+      "detalhes": {
+        "artista": "Johannes Voss",
+        "set": "Tarkir: Dragonstorm Commander",
+        "numero": "299",
+        "texto": "Choose two —\n• Prismari Command deals 2 damage to any target.\n• Target player draws two cards, then discards two cards.\n• Target player creates a Treasure token.\n• Destroy target artifact.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/1/5/15e291f4-068a-441c-8b43-05055199aca4.jpg?1743207195"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:48.801Z",
+      "set_code": "tdc",
+      "id": 70
+    },
+    {
+      "nome": "Rakdos Carnarium",
+      "preco": "$0.39",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/2/b2eaa0f2-9f8e-4b41-8916-9c9a985c39de.jpg?1706240271",
+      "resumo": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {B}{R}.",
+      "detalhes": {
+        "artista": "John Avon",
+        "set": "Ravnica: Clue Edition",
+        "numero": "243",
+        "texto": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {B}{R}.",
+        "formato": "Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/2/b2eaa0f2-9f8e-4b41-8916-9c9a985c39de.jpg?1706240271"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:49.234Z",
+      "set_code": "clu",
+      "id": 71
+    },
+    {
+      "nome": "Raucous Theater",
+      "preco": "$8.43",
+      "descricao": "Land — Swamp Mountain",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/5/b598c93e-dae1-4d71-a9e4-917abf76d2d0.jpg?1759236530",
+      "resumo": "({T}: Add {B} or {R}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+      "detalhes": {
+        "artista": "Sergey Glushakov",
+        "set": "Murders at Karlov Manor",
+        "numero": "266",
+        "texto": "({T}: Add {B} or {R}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/5/b598c93e-dae1-4d71-a9e4-917abf76d2d0.jpg?1759236530"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:49.683Z",
+      "set_code": "mkm",
+      "id": 72
+    },
+    {
+      "nome": "Relic of Sauron",
+      "preco": "$7.98",
+      "descricao": "Artifact",
+      "custoMana": "4",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/1/7/175b3d28-5c74-4972-9b5c-5e39762c78f4.jpg?1686964447",
+      "resumo": "{T}: Add two mana in any combination of {U}, {B}, and/or {R}.\n{3}, {T}: Draw two cards, then discard a card.",
+      "detalhes": {
+        "artista": "Anton Solovianchyk",
+        "set": "Tales of Middle-earth Commander",
+        "numero": "79",
+        "texto": "{T}: Add two mana in any combination of {U}, {B}, and/or {R}.\n{3}, {T}: Draw two cards, then discard a card.",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/1/7/175b3d28-5c74-4972-9b5c-5e39762c78f4.jpg?1686964447"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:50.091Z",
+      "set_code": "ltc",
+      "id": 73
+    },
+    {
+      "nome": "Ripples of Undeath",
+      "preco": "$5.98",
+      "descricao": "Enchantment",
+      "custoMana": "1B",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/2/a201d1bc-e3fe-4f59-bd48-3683996ac308.jpg?1717012070",
+      "resumo": "At the beginning of your first main phase, mill three cards. Then you may pay {1} and 3 life. If you do, put a card from among those cards into your hand.",
+      "detalhes": {
+        "artista": "Ben Wootten",
+        "set": "Modern Horizons 3",
+        "numero": "107",
+        "texto": "At the beginning of your first main phase, mill three cards. Then you may pay {1} and 3 life. If you do, put a card from among those cards into your hand.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/2/a201d1bc-e3fe-4f59-bd48-3683996ac308.jpg?1717012070"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:50.490Z",
+      "set_code": "mh3",
+      "id": 74
+    },
+    {
+      "nome": "River Kelpie",
+      "preco": "$0.12",
+      "descricao": "Creature — Beast",
+      "custoMana": "3UU",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/7/2/7203136a-2556-4489-ae1e-1ff13a488f39.jpg?1743206403",
+      "resumo": "Whenever this creature or another permanent enters from a graveyard, draw a card.\nWhenever a player casts a spell from a graveyard, draw a card.\nPersist (When this creature dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)",
+      "detalhes": {
+        "artista": "Jeff Easley",
+        "set": "Tarkir: Dragonstorm Commander",
+        "numero": "166",
+        "texto": "Whenever this creature or another permanent enters from a graveyard, draw a card.\nWhenever a player casts a spell from a graveyard, draw a card.\nPersist (When this creature dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.)",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "3",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/2/7203136a-2556-4489-ae1e-1ff13a488f39.jpg?1743206403"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:50.944Z",
+      "set_code": "tdc",
+      "id": 75
+    },
+    {
+      "nome": "Sauron, Lord of the Rings",
+      "preco": "$0.40",
+      "descricao": "Legendary Creature — Avatar Horror",
+      "custoMana": "5UBR",
+      "cores": [
+        "preto",
+        "vermelho",
+        "azul"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/f/c/fc53dec0-79fe-4f6f-9d5b-cf298588e808.jpg?1686963724",
+      "resumo": "When you cast this spell, amass Orcs 5, mill five cards, then return a creature card from your graveyard to the battlefield.\nTrample\nWhenever a commander an opponent controls dies, the Ring tempts you.",
+      "detalhes": {
+        "artista": "Alex Brock",
+        "set": "Tales of Middle-earth Commander",
+        "numero": "4",
+        "texto": "When you cast this spell, amass Orcs 5, mill five cards, then return a creature card from your graveyard to the battlefield.\nTrample\nWhenever a commander an opponent controls dies, the Ring tempts you.",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "9",
+        "resistencia": "9"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/f/c/fc53dec0-79fe-4f6f-9d5b-cf298588e808.jpg?1686963724"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:50.972Z",
+      "set_code": "ltc",
+      "id": 76
+    },
+    {
+      "nome": "Sauron, the Dark Lord",
+      "preco": "$9.02",
+      "descricao": "Legendary Creature — Avatar Horror",
+      "custoMana": "3UBR",
+      "cores": [
+        "preto",
+        "vermelho",
+        "azul"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/0/3/034e0929-b2c7-4b5f-94f2-8eaf4fb1a2a1.jpg?1693611218",
+      "resumo": "Ward—Sacrifice a legendary artifact or legendary creature.\nWhenever an opponent casts a spell, amass Orcs 1.\nWhenever an Army you control deals combat damage to a player, the Ring tempts you.\nWhenever the Ring tempts you, you may discard your hand. If you do, draw four cards.",
+      "detalhes": {
+        "artista": "Kieran Yanner",
+        "set": "The Lord of the Rings: Tales of Middle-earth",
+        "numero": "224",
+        "texto": "Ward—Sacrifice a legendary artifact or legendary creature.\nWhenever an opponent casts a spell, amass Orcs 1.\nWhenever an Army you control deals combat damage to a player, the Ring tempts you.\nWhenever the Ring tempts you, you may discard your hand. If you do, draw four cards.",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "7",
+        "resistencia": "6"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/0/3/034e0929-b2c7-4b5f-94f2-8eaf4fb1a2a1.jpg?1693611218"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:51.419Z",
+      "set_code": "ltr",
+      "id": 77
+    },
+    {
+      "nome": "Scalding Tarn",
+      "preco": "$24.34",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/7/1/71e491c5-8c07-449b-b2f1-ffa052e6d311.jpg?1738703652",
+      "resumo": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Mountain card, put it onto the battlefield, then shuffle.",
+      "detalhes": {
+        "artista": "Philip Straub",
+        "set": "Modern Horizons 2",
+        "numero": "254",
+        "texto": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Mountain card, put it onto the battlefield, then shuffle.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/1/71e491c5-8c07-449b-b2f1-ffa052e6d311.jpg?1738703652"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:51.857Z",
+      "set_code": "mh2",
+      "id": 78
+    },
+    {
+      "nome": "Scholar of the Lost Trove",
+      "preco": "$0.30",
+      "descricao": "Creature — Sphinx",
+      "custoMana": "5UU",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/a/aa254a86-3c30-408d-9c14-befd472f9740.jpg?1651525848",
+      "resumo": "Flying\nWhen this creature enters, you may cast target instant, sorcery, or artifact card from your graveyard without paying its mana cost. If an instant or sorcery spell cast this way would be put into your graveyard, exile it instead.",
+      "detalhes": {
+        "artista": "Volkan Baǵa",
+        "set": "Jumpstart",
+        "numero": "14",
+        "texto": "Flying\nWhen this creature enters, you may cast target instant, sorcery, or artifact card from your graveyard without paying its mana cost. If an instant or sorcery spell cast this way would be put into your graveyard, exile it instead.",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "5",
+        "resistencia": "5"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/a/aa254a86-3c30-408d-9c14-befd472f9740.jpg?1651525848"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:52.272Z",
+      "set_code": "jmp",
+      "id": 79
+    },
+    {
+      "nome": "Search for Azcanta // Azcanta, the Sunken Ruin",
+      "preco": "$2.25",
+      "descricao": "Legendary Enchantment // Legendary Land",
+      "custoMana": "1U",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/1/a/1a7e242e-bb48-4134-a1c2-6033713d658f.jpg?1665819797",
+      "resumo": "At the beginning of your upkeep, surveil 1. Then if you have seven or more cards in your graveyard, you may transform Search for Azcanta. (Look at the top card of your library. You may put that card into your graveyard.)\n(Transforms from Search for Azcanta.)\n{T}: Add {U}.\n{2}{U}, {T}: Look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",
+      "detalhes": {
+        "artista": "Magali Villeneuve",
+        "set": "Ixalan",
+        "numero": "74",
+        "texto": "At the beginning of your upkeep, surveil 1. Then if you have seven or more cards in your graveyard, you may transform Search for Azcanta. (Look at the top card of your library. You may put that card into your graveyard.)\n(Transforms from Search for Azcanta.)\n{T}: Add {U}.\n{2}{U}, {T}: Look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/1/a/1a7e242e-bb48-4134-a1c2-6033713d658f.jpg?1665819797"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:52.713Z",
+      "set_code": "xln",
+      "id": 80
+    },
+    {
+      "nome": "Shivan Reef",
+      "preco": "$0.28",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/7/2/72bba14a-c813-49c8-bf73-f41e1bdc1099.jpg?1752945498",
+      "resumo": "{T}: Add {C}.\n{T}: Add {U} or {R}. This land deals 1 damage to you.",
+      "detalhes": {
+        "artista": "Andrew Mar",
+        "set": "Edge of Eternities Commander",
+        "numero": "179",
+        "texto": "{T}: Add {C}.\n{T}: Add {U} or {R}. This land deals 1 damage to you.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/2/72bba14a-c813-49c8-bf73-f41e1bdc1099.jpg?1752945498"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:53.126Z",
+      "set_code": "eoc",
+      "id": 81
+    },
+    {
+      "nome": "Sol Ring",
+      "preco": "$1.22",
+      "descricao": "Artifact",
+      "custoMana": "1",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/e/e/ee6e5a35-fe21-4dee-b0ef-a8f2841511ad.jpg?1764180059",
+      "resumo": "{T}: Add {C}{C}.",
+      "detalhes": {
+        "artista": "Steven Belledin",
+        "set": "Edge of Eternities Commander",
+        "numero": "57",
+        "texto": "{T}: Add {C}{C}.",
+        "formato": "Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/e/e/ee6e5a35-fe21-4dee-b0ef-a8f2841511ad.jpg?1764180059"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:53.892Z",
+      "set_code": "eoc",
+      "id": 82
+    },
+    {
+      "nome": "Start the TARDIS",
+      "preco": "$0.08",
+      "descricao": "Sorcery",
+      "custoMana": "1U",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/f/3/f3574926-dd5a-4997-b9e2-7b051bc59c57.jpg?1696636585",
+      "resumo": "Surveil 2, then draw a card. You may planeswalk. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)\nJump-start (You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.)",
+      "detalhes": {
+        "artista": "Mandy Jurgens",
+        "set": "Doctor Who",
+        "numero": "56",
+        "texto": "Surveil 2, then draw a card. You may planeswalk. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)\nJump-start (You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.)",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/f/3/f3574926-dd5a-4997-b9e2-7b051bc59c57.jpg?1696636585"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:54.322Z",
+      "set_code": "who",
+      "id": 83
+    },
+    {
+      "nome": "Steam Vents",
+      "preco": "$17.00",
+      "descricao": "Land — Island Mountain",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/6/b66daa94-d367-4812-9f18-f35378c1febb.jpg?1759144847",
+      "resumo": "({T}: Add {U} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "detalhes": {
+        "artista": "Adam Paquette",
+        "set": "Lorwyn Eclipsed",
+        "numero": "267",
+        "texto": "({T}: Add {U} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/6/b66daa94-d367-4812-9f18-f35378c1febb.jpg?1759144847"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:54.605Z",
+      "set_code": "ecl",
+      "id": 84
+    },
+    {
+      "nome": "Stone of Erech",
+      "preco": "$0.18",
+      "descricao": "Legendary Artifact",
+      "custoMana": "1",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/c/bc02e193-df33-4eb1-adc1-b51ee931218a.jpg?1686970297",
+      "resumo": "If a creature an opponent controls would die, exile it instead.\n{2}, {T}, Sacrifice Stone of Erech: Exile target player's graveyard. Draw a card.",
+      "detalhes": {
+        "artista": "Jonas De Ro",
+        "set": "The Lord of the Rings: Tales of Middle-earth",
+        "numero": "251",
+        "texto": "If a creature an opponent controls would die, exile it instead.\n{2}, {T}, Sacrifice Stone of Erech: Exile target player's graveyard. Draw a card.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/c/bc02e193-df33-4eb1-adc1-b51ee931218a.jpg?1686970297"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:55.019Z",
+      "set_code": "ltr",
+      "id": 85
+    },
+    {
+      "nome": "Sulfurous Springs",
+      "preco": "$0.61",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/e/e/eedb9df2-20d3-4cfd-8aed-336edc37d5a9.jpg?1752945541",
+      "resumo": "{T}: Add {C}.\n{T}: Add {B} or {R}. This land deals 1 damage to you.",
+      "detalhes": {
+        "artista": "Bruce Brenneise",
+        "set": "Edge of Eternities Commander",
+        "numero": "185",
+        "texto": "{T}: Add {C}.\n{T}: Add {B} or {R}. This land deals 1 damage to you.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/e/e/eedb9df2-20d3-4cfd-8aed-336edc37d5a9.jpg?1752945541"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:55.422Z",
+      "set_code": "eoc",
+      "id": 86
+    },
+    {
+      "nome": "Talon Gates of Madara",
+      "preco": "$24.12",
+      "descricao": "Land — Gate",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/d/e/de92facf-762b-4a23-8d5e-bb673b0500c0.jpg?1717190007",
+      "resumo": "When this land enters, up to one target creature phases out.\n{T}: Add {C}.\n{1}, {T}: Add one mana of any color.\n{4}: Put this card from your hand onto the battlefield.",
+      "detalhes": {
+        "artista": "Steven Belledin",
+        "set": "Modern Horizons 3 Commander",
+        "numero": "82",
+        "texto": "When this land enters, up to one target creature phases out.\n{T}: Add {C}.\n{1}, {T}: Add one mana of any color.\n{4}: Put this card from your hand onto the battlefield.",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/d/e/de92facf-762b-4a23-8d5e-bb673b0500c0.jpg?1717190007"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:55.860Z",
+      "set_code": "m3c",
+      "id": 87
+    },
+    {
+      "nome": "Temple of the False God",
+      "preco": "$0.12",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/2/3/23d62c88-3a7a-4eef-8ec4-ff1243e6ce93.jpg?1726285545",
+      "resumo": "{T}: Add {C}{C}. Activate only if you control five or more lands.",
+      "detalhes": {
+        "artista": "Brian Snõddy",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "313",
+        "texto": "{T}: Add {C}{C}. Activate only if you control five or more lands.",
+        "formato": "Legacy, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/2/3/23d62c88-3a7a-4eef-8ec4-ff1243e6ce93.jpg?1726285545"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:56.395Z",
+      "set_code": "dsc",
+      "id": 88
+    },
+    {
+      "nome": "Terror of the Peaks",
+      "preco": "$18.88",
+      "descricao": "Creature — Dragon",
+      "custoMana": "3RR",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/9/0/904ff94a-4db4-44a6-8593-89c32905b3fc.jpg?1712355862",
+      "resumo": "Flying\nSpells your opponents cast that target this creature cost an additional 3 life to cast.\nWhenever another creature you control enters, this creature deals damage equal to that creature's power to any target.",
+      "detalhes": {
+        "artista": "Joshua Raphael",
+        "set": "Outlaws of Thunder Junction",
+        "numero": "149",
+        "texto": "Flying\nSpells your opponents cast that target this creature cost an additional 3 life to cast.\nWhenever another creature you control enters, this creature deals damage equal to that creature's power to any target.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "5",
+        "resistencia": "4"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/9/0/904ff94a-4db4-44a6-8593-89c32905b3fc.jpg?1712355862"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:56.800Z",
+      "set_code": "otj",
+      "id": 89
+    },
+    {
+      "nome": "Thran Dynamo",
+      "preco": "$2.67",
+      "descricao": "Artifact",
+      "custoMana": "4",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/7/c/7ce5f12e-fc02-42f8-a5ca-b523050d4650.jpg?1689999865",
+      "resumo": "{T}: Add {C}{C}{C}.",
+      "detalhes": {
+        "artista": "Ron Spears",
+        "set": "Commander Masters",
+        "numero": "415",
+        "texto": "{T}: Add {C}{C}{C}.",
+        "formato": "Legacy, Vintage, Commander, Modern"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/c/7ce5f12e-fc02-42f8-a5ca-b523050d4650.jpg?1689999865"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:57.021Z",
+      "set_code": "cmm",
+      "id": 90
+    },
+    {
+      "nome": "Thundering Falls",
+      "preco": "$12.63",
+      "descricao": "Land — Island Mountain",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/1/7/17260fff-b239-4af4-9306-3236ae3fa5a5.jpg?1759236532",
+      "resumo": "({T}: Add {U} or {R}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+      "detalhes": {
+        "artista": "Grady Frederick",
+        "set": "Murders at Karlov Manor",
+        "numero": "269",
+        "texto": "({T}: Add {U} or {R}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/1/7/17260fff-b239-4af4-9306-3236ae3fa5a5.jpg?1759236532"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:57.465Z",
+      "set_code": "mkm",
+      "id": 91
+    },
+    {
+      "nome": "Too Greedily, Too Deep",
+      "preco": "$0.18",
+      "descricao": "Sorcery",
+      "custoMana": "5BR",
+      "cores": [
+        "preto",
+        "vermelho"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/3/2/328b93f0-5078-4334-9c95-60ecdd17a388.jpg?1686964382",
+      "resumo": "Put target creature card from a graveyard onto the battlefield under your control. That creature deals damage equal to its power to each other creature.",
+      "detalhes": {
+        "artista": "Anton Solovianchyk",
+        "set": "Tales of Middle-earth Commander",
+        "numero": "72",
+        "texto": "Put target creature card from a graveyard onto the battlefield under your control. That creature deals damage equal to its power to each other creature.",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/3/2/328b93f0-5078-4334-9c95-60ecdd17a388.jpg?1686964382"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:57.873Z",
+      "set_code": "ltc",
+      "id": 92
+    },
+    {
+      "nome": "Training Center",
+      "preco": "$10.69",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/7/8/78a39d22-5e3b-4ba0-b728-dbf16b61fc8f.jpg?1690000040",
+      "resumo": "This land enters tapped unless you have two or more opponents.\n{T}: Add {U} or {R}.",
+      "detalhes": {
+        "artista": "Daniel Ljunggren",
+        "set": "Commander Masters",
+        "numero": "434",
+        "texto": "This land enters tapped unless you have two or more opponents.\n{T}: Add {U} or {R}.",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/8/78a39d22-5e3b-4ba0-b728-dbf16b61fc8f.jpg?1690000040"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:58.323Z",
+      "set_code": "cmm",
+      "id": 93
+    },
+    {
+      "nome": "Trumpeting Carnosaur",
+      "preco": "$2.35",
+      "descricao": "Creature — Dinosaur",
+      "custoMana": "4RR",
+      "cores": [
+        "vermelho"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/e/d/edc035ca-f0a3-4814-9405-d6dc6f048315.jpg?1699044357",
+      "resumo": "Trample\nWhen this creature enters, discover 5.\n{2}{R}, Discard this card: It deals 3 damage to target creature or planeswalker.",
+      "detalhes": {
+        "artista": "Lars Grant-West",
+        "set": "The Lost Caverns of Ixalan",
+        "numero": "171",
+        "texto": "Trample\nWhen this creature enters, discover 5.\n{2}{R}, Discard this card: It deals 3 damage to target creature or planeswalker.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "7",
+        "resistencia": "6"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/e/d/edc035ca-f0a3-4814-9405-d6dc6f048315.jpg?1699044357"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:58.754Z",
+      "set_code": "lci",
+      "id": 94
+    },
+    {
+      "nome": "Undercity Sewers",
+      "preco": "$17.84",
+      "descricao": "Land — Island Swamp",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg?1759236533",
+      "resumo": "({T}: Add {U} or {B}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+      "detalhes": {
+        "artista": "Yeong-Hao Han",
+        "set": "Murders at Karlov Manor",
+        "numero": "270",
+        "texto": "({T}: Add {U} or {B}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/2/b/2b5801fb-2026-4f25-98bc-ebb2f99684b9.jpg?1759236533"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:59.270Z",
+      "set_code": "mkm",
+      "id": 95
+    },
+    {
+      "nome": "Underground River",
+      "preco": "$0.96",
+      "descricao": "Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/5/e/5e50c8d5-6b22-4fc6-87ea-3d7d77ced17f.jpg?1726285574",
+      "resumo": "{T}: Add {C}.\n{T}: Add {U} or {B}. This land deals 1 damage to you.",
+      "detalhes": {
+        "artista": "Volkan Baǵa",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "321",
+        "texto": "{T}: Add {C}.\n{T}: Add {U} or {B}. This land deals 1 damage to you.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/5/e/5e50c8d5-6b22-4fc6-87ea-3d7d77ced17f.jpg?1726285574"
+        }
+      ],
+      "importedAt": "2025-12-01T01:48:59.680Z",
+      "set_code": "dsc",
+      "id": 96
+    },
+    {
+      "nome": "Urborg, Tomb of Yawgmoth",
+      "preco": "$46.73",
+      "descricao": "Legendary Land",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/9/e/9e1a9e38-6ffc-490f-b0be-23ba4e8204c6.jpg?1619399578",
+      "resumo": "Each land is a Swamp in addition to its other land types.",
+      "detalhes": {
+        "artista": "John Avon",
+        "set": "Time Spiral Remastered",
+        "numero": "287",
+        "texto": "Each land is a Swamp in addition to its other land types.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/9/e/9e1a9e38-6ffc-490f-b0be-23ba4e8204c6.jpg?1619399578"
+        }
+      ],
+      "importedAt": "2025-12-01T01:49:00.120Z",
+      "set_code": "tsr",
+      "id": 97
+    },
+    {
+      "nome": "Valgavoth, Terror Eater",
+      "preco": "$12.09",
+      "descricao": "Legendary Creature — Elder Demon",
+      "custoMana": "6BBB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/7/7/7740ff55-67bb-409e-90f7-2c2c8b8c770a.jpg?1726286296",
+      "resumo": "Flying, lifelink\nWard—Sacrifice three nonland permanents.\nIf a card you didn't control would be put into an opponent's graveyard from anywhere, exile it instead.\nDuring your turn, you may play cards exiled with Valgavoth. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.",
+      "detalhes": {
+        "artista": "Antonio José Manzanedo",
+        "set": "Duskmourn: House of Horror",
+        "numero": "120",
+        "texto": "Flying, lifelink\nWard—Sacrifice three nonland permanents.\nIf a card you didn't control would be put into an opponent's graveyard from anywhere, exile it instead.\nDuring your turn, you may play cards exiled with Valgavoth. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "9",
+        "resistencia": "9"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/7/7740ff55-67bb-409e-90f7-2c2c8b8c770a.jpg?1726286296"
+        }
+      ],
+      "importedAt": "2025-12-01T01:49:00.626Z",
+      "set_code": "dsk",
+      "id": 98
+    },
+    {
+      "nome": "Valki, God of Lies // Tibalt, Cosmic Impostor",
+      "preco": "$3.23",
+      "descricao": "Legendary Creature — God // Legendary Planeswalker — Tibalt",
+      "custoMana": "1B",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/e/a/ea7e4c65-b4c4-4795-9475-3cba71c50ea5.jpg?1739519662",
+      "resumo": "When Valki enters, each opponent reveals their hand. For each opponent, exile a creature card they revealed this way until Valki leaves the battlefield.\n{X}: Choose a creature card exiled with Valki with mana value X. Valki becomes a copy of that card.\nAs Tibalt enters, you get an emblem with \"You may play cards exiled with Tibalt, Cosmic Impostor, and you may spend mana as though it were mana of any color to cast those spells.\"\n+2: Exile the top card of each player's library.\n−3: Exile target artifact or creature.\n−8: Exile all graveyards. Add {R}{R}{R}.",
+      "detalhes": {
+        "artista": "Yongjae Choi",
+        "set": "Kaldheim",
+        "numero": "114",
+        "texto": "When Valki enters, each opponent reveals their hand. For each opponent, exile a creature card they revealed this way until Valki leaves the battlefield.\n{X}: Choose a creature card exiled with Valki with mana value X. Valki becomes a copy of that card.\nAs Tibalt enters, you get an emblem with \"You may play cards exiled with Tibalt, Cosmic Impostor, and you may spend mana as though it were mana of any color to cast those spells.\"\n+2: Exile the top card of each player's library.\n−3: Exile target artifact or creature.\n−8: Exile all graveyards. Add {R}{R}{R}.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "2",
+        "resistencia": "1",
+        "lealdade": "5"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/e/a/ea7e4c65-b4c4-4795-9475-3cba71c50ea5.jpg?1739519662"
+        }
+      ],
+      "importedAt": "2025-12-01T01:49:01.052Z",
+      "set_code": "khm",
+      "id": 99
+    },
+    {
+      "nome": "Vile Entomber",
+      "preco": "$0.51",
+      "descricao": "Creature — Zombie Warlock",
+      "custoMana": "2BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/8/3/833b5a32-5d77-4e46-a524-25bada29ef59.jpg?1730490936",
+      "resumo": "Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)\nWhen this creature enters, search your library for a card, put that card into your graveyard, then shuffle.",
+      "detalhes": {
+        "artista": "Chris Cold",
+        "set": "Foundations",
+        "numero": "616",
+        "texto": "Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)\nWhen this creature enters, search your library for a card, put that card into your graveyard, then shuffle.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "2",
+        "resistencia": "2"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/8/3/833b5a32-5d77-4e46-a524-25bada29ef59.jpg?1730490936"
+        }
+      ],
+      "importedAt": "2025-12-01T01:49:01.509Z",
+      "set_code": "fdn",
+      "id": 100
+    },
+    {
+      "nome": "Volatile Stormdrake",
+      "preco": "$0.51",
+      "descricao": "Creature — Drake",
+      "custoMana": "1U",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/2/e/2e6e3232-8bb8-4504-9597-dfdfc6d634bd.jpg?1717011847",
+      "resumo": "Flying, hexproof from activated and triggered abilities\nWhen this creature enters, exchange control of this creature and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value.",
+      "detalhes": {
+        "artista": "Campbell White",
+        "set": "Modern Horizons 3",
+        "numero": "79",
+        "texto": "Flying, hexproof from activated and triggered abilities\nWhen this creature enters, exchange control of this creature and target creature an opponent controls. If you do, you get {E}{E}{E}{E}, then sacrifice that creature unless you pay an amount of {E} equal to its mana value.",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "3",
+        "resistencia": "2"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/2/e/2e6e3232-8bb8-4504-9597-dfdfc6d634bd.jpg?1717011847"
+        }
+      ],
+      "importedAt": "2025-12-01T01:49:01.940Z",
+      "set_code": "mh3",
+      "id": 101
+    },
+    {
+      "nome": "Watery Grave",
+      "preco": "$7.48",
+      "descricao": "Land — Island Swamp",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/5/b/5b8170dc-6a90-46fc-9989-7575f3d402b5.jpg?1752947617",
+      "resumo": "({T}: Add {U} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+      "detalhes": {
+        "artista": "Sergey Glushakov",
+        "set": "Edge of Eternities",
+        "numero": "261",
+        "texto": "({T}: Add {U} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/5/b/5b8170dc-6a90-46fc-9989-7575f3d402b5.jpg?1752947617"
+        }
+      ],
+      "importedAt": "2025-12-01T01:49:02.355Z",
+      "set_code": "eoe",
+      "id": 102
+    },
+    {
+      "nome": "Whip of Erebos",
+      "preco": "$5.54",
+      "descricao": "Legendary Enchantment Artifact",
+      "custoMana": "2BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/7/b738612f-4e78-4b19-9392-6c074956d6e4.jpg?1726284925",
+      "resumo": "Creatures you control have lifelink.\n{2}{B}{B}, {T}: Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step. If it would leave the battlefield, exile it instead of putting it anywhere else. Activate only as a sorcery.",
+      "detalhes": {
+        "artista": "Yeong-Hao Han",
+        "set": "Duskmourn: House of Horror Commander",
+        "numero": "159",
+        "texto": "Creatures you control have lifelink.\n{2}{B}{B}, {T}: Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step. If it would leave the battlefield, exile it instead of putting it anywhere else. Activate only as a sorcery.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/7/b738612f-4e78-4b19-9392-6c074956d6e4.jpg?1726284925"
+        }
+      ],
+      "importedAt": "2025-12-01T01:49:02.552Z",
+      "set_code": "dsc",
+      "id": 103
+    },
+    {
+      "nome": "Wonder",
+      "preco": "$1.04",
+      "descricao": "Creature — Incarnation",
+      "custoMana": "3U",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/5/6/567abd78-d4a3-4a33-9b5b-b5ca361059cc.jpg?1743206429",
+      "resumo": "Flying\nAs long as this card is in your graveyard and you control an Island, creatures you control have flying.",
+      "detalhes": {
+        "artista": "Rebecca Guay",
+        "set": "Tarkir: Dragonstorm Commander",
+        "numero": "170",
+        "texto": "Flying\nAs long as this card is in your graveyard and you control an Island, creatures you control have flying.",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "2",
+        "resistencia": "2"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/5/6/567abd78-d4a3-4a33-9b5b-b5ca361059cc.jpg?1743206429"
+        }
+      ],
+      "importedAt": "2025-12-01T01:49:02.973Z",
+      "set_code": "tdc",
+      "id": 104
+    },
+    {
+      "nome": "Flotsam // Jetsam",
+      "preco": "$0.17",
+      "descricao": "Instant // Sorcery",
+      "custoMana": "1G/U//4U/BU/B",
+      "cores": [
+        "preto",
+        "verde",
+        "azul"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/1/c1500cbf-5619-465e-a97b-75e676ce789b.jpg?1706900060",
+      "resumo": "Mill three cards. Investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nEach opponent mills three cards, then you may cast a spell from each opponent's graveyard without paying its mana cost. If a spell cast this way would be put into a graveyard, exile it instead.",
+      "detalhes": {
+        "artista": "Anastasia Ovchinnikova",
+        "set": "Murders at Karlov Manor",
+        "numero": "247",
+        "texto": "Mill three cards. Investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nEach opponent mills three cards, then you may cast a spell from each opponent's graveyard without paying its mana cost. If a spell cast this way would be put into a graveyard, exile it instead.",
+        "formato": "Standard, Pioneer, Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/1/c1500cbf-5619-465e-a97b-75e676ce789b.jpg?1706900060"
+        }
+      ],
+      "importedAt": "2025-12-01T02:07:57.322Z",
+      "set_code": "mkm",
+      "id": 105
+    },
+    {
+      "nome": "Phabine, Boss's Confidant",
+      "preco": "$0.37",
+      "descricao": "Legendary Creature — Cat Advisor",
+      "custoMana": "3RGW",
+      "cores": [
+        "verde",
+        "vermelho",
+        "branco"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/f/0/f0f238f6-3578-4e16-bfd0-2f5a452e46fe.jpg?1673481712",
+      "resumo": "Creature tokens you control have haste.\nParley — At the beginning of combat on your turn, each player reveals the top card of their library. For each land card revealed this way, you create a 1/1 green and white Citizen creature token. Then creatures you control get +1/+1 until end of turn for each nonland card revealed this way. Then each player draws a card.",
+      "detalhes": {
+        "artista": "Ryan Pancoast",
+        "set": "New Capenna Commander",
+        "numero": "9",
+        "texto": "Creature tokens you control have haste.\nParley — At the beginning of combat on your turn, each player reveals the top card of their library. For each land card revealed this way, you create a 1/1 green and white Citizen creature token. Then creatures you control get +1/+1 until end of turn for each nonland card revealed this way. Then each player draws a card.",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "3",
+        "resistencia": "6"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/f/0/f0f238f6-3578-4e16-bfd0-2f5a452e46fe.jpg?1673481712"
+        }
+      ],
+      "importedAt": "2025-12-01T02:58:09.749Z",
+      "set_code": "ncc",
+      "id": 106
+    },
+    {
+      "nome": "Plains",
+      "preco": "$0.06",
+      "descricao": "Basic Land — Plains",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/4/0/4069fb4a-8ee1-41ef-ab93-39a8cc58e0e5.jpg?1764122051",
+      "resumo": "({T}: Add {W}.)",
+      "detalhes": {
+        "artista": "Slawek Fedorczuk",
+        "set": "Avatar: The Last Airbender",
+        "numero": "282",
+        "texto": "({T}: Add {W}.)",
+        "formato": "Standard, Pioneer, Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/4/0/4069fb4a-8ee1-41ef-ab93-39a8cc58e0e5.jpg?1764122051"
+        }
+      ],
+      "importedAt": "2025-12-01T02:58:10.622Z",
+      "set_code": "tla",
+      "id": 107
+    },
+    {
+      "nome": "Swamp",
+      "preco": "$0.08",
+      "descricao": "Basic Land — Swamp",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/f/0/f0b234d8-d6bb-48ec-8a4d-d8a570a69c62.jpg?1764122062",
+      "resumo": "({T}: Add {B}.)",
+      "detalhes": {
+        "artista": "Matteo Bassini",
+        "set": "Avatar: The Last Airbender",
+        "numero": "284",
+        "texto": "({T}: Add {B}.)",
+        "formato": "Standard, Pioneer, Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/f/0/f0b234d8-d6bb-48ec-8a4d-d8a570a69c62.jpg?1764122062"
+        }
+      ],
+      "importedAt": "2025-12-01T02:58:11.334Z",
+      "set_code": "tla",
+      "id": 108
+    },
+    {
+      "nome": "Forest",
+      "preco": "$0.06",
+      "descricao": "Basic Land — Forest",
+      "custoMana": "",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Common",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/3/a305e44f-4253-4754-b83f-1e34103d77b0.jpg?1764122074",
+      "resumo": "({T}: Add {G}.)",
+      "detalhes": {
+        "artista": "Maojin Lee",
+        "set": "Avatar: The Last Airbender",
+        "numero": "286",
+        "texto": "({T}: Add {G}.)",
+        "formato": "Standard, Pioneer, Modern, Legacy, Pauper, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/3/a305e44f-4253-4754-b83f-1e34103d77b0.jpg?1764122074"
+        }
+      ],
+      "importedAt": "2025-12-01T02:58:12.119Z",
+      "set_code": "tla",
+      "id": 109
+    },
+    {
+      "nome": "Dogmeat, Ever Loyal",
+      "preco": "$4.71",
+      "descricao": "Legendary Creature — Dog",
+      "custoMana": "RGW",
+      "cores": [
+        "verde",
+        "vermelho",
+        "branco"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/e/c/ecda442d-cee3-4c92-b84b-bc6851d2c046.jpg?1708743573",
+      "resumo": "When Dogmeat enters, mill five cards, then return an Aura or Equipment card from your graveyard to your hand.\nWhenever a creature you control that's enchanted or equipped attacks, create a Junk token. (It's an artifact with \"{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.\")",
+      "detalhes": {
+        "artista": "Mark Poole",
+        "set": "Fallout",
+        "numero": "340",
+        "texto": "When Dogmeat enters, mill five cards, then return an Aura or Equipment card from your graveyard to your hand.\nWhenever a creature you control that's enchanted or equipped attacks, create a Junk token. (It's an artifact with \"{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.\")",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "3",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/e/c/ecda442d-cee3-4c92-b84b-bc6851d2c046.jpg?1708743573"
+        }
+      ],
+      "importedAt": "2025-12-03T02:22:59.607Z",
+      "set_code": "pip",
+      "id": 110
+    },
+    {
+      "nome": "Boros Reckoner",
+      "preco": "$0.15",
+      "descricao": "Creature — Minotaur Wizard",
+      "custoMana": "R/WR/WR/W",
+      "cores": [
+        "vermelho",
+        "branco"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/5/5/55a2f767-5928-44c5-91b7-2300bade458f.jpg?1706240975",
+      "resumo": "Whenever this creature is dealt damage, it deals that much damage to any target.\n{R/W}: This creature gains first strike until end of turn.",
+      "detalhes": {
+        "artista": "Howard Lyon",
+        "set": "Murders at Karlov Manor Commander",
+        "numero": "201",
+        "texto": "Whenever this creature is dealt damage, it deals that much damage to any target.\n{R/W}: This creature gains first strike until end of turn.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "3",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/5/5/55a2f767-5928-44c5-91b7-2300bade458f.jpg?1706240975"
+        }
+      ],
+      "importedAt": "2025-12-03T02:24:35.196Z",
+      "set_code": "mkc",
+      "id": 111
+    },
+    {
+      "nome": "Child of Alara",
+      "preco": "$0.89",
+      "descricao": "Legendary Creature — Avatar",
+      "custoMana": "WUBRG",
+      "cores": [
+        "preto",
+        "verde",
+        "vermelho",
+        "azul",
+        "branco"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/2/b2373625-af3c-4c2a-a1d1-5288c446955d.jpg?1673148447",
+      "resumo": "Trample\nWhen Child of Alara dies, destroy all nonland permanents. They can't be regenerated.",
+      "detalhes": {
+        "artista": "Steve Argyle",
+        "set": "Double Masters 2022",
+        "numero": "192",
+        "texto": "Trample\nWhen Child of Alara dies, destroy all nonland permanents. They can't be regenerated.",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "6",
+        "resistencia": "6"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/2/b2373625-af3c-4c2a-a1d1-5288c446955d.jpg?1673148447"
+        }
+      ],
+      "importedAt": "2025-12-03T21:01:58.016Z",
+      "set_code": "2x2",
+      "id": 112
+    },
+    {
+      "nome": "Ashiok's Adept",
+      "preco": "$0.04",
+      "descricao": "Creature — Human Wizard",
+      "custoMana": "2B",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/8/6/86acd1cc-5238-4734-a324-b4cecffc0bab.jpg?1593091857",
+      "resumo": "Heroic — Whenever you cast a spell that targets this creature, each opponent discards a card.",
+      "detalhes": {
+        "artista": "Karla Ortiz",
+        "set": "Born of the Gods",
+        "numero": "59",
+        "texto": "Heroic — Whenever you cast a spell that targets this creature, each opponent discards a card.",
+        "formato": "Pioneer, Modern, Legacy, Vintage, Commander",
+        "poder": "1",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/8/6/86acd1cc-5238-4734-a324-b4cecffc0bab.jpg?1593091857"
+        }
+      ],
+      "importedAt": "2025-12-03T21:52:07.423Z",
+      "set_code": "bng",
+      "id": 114
+    },
+    {
+      "nome": "Tinker",
+      "preco": "$3.76",
+      "descricao": "Sorcery",
+      "custoMana": "2U",
+      "cores": [
+        "azul"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/7/d/7da23b15-dfb8-4267-9b33-d7a4c035c434.jpg?1562863289",
+      "resumo": "As an additional cost to cast this spell, sacrifice an artifact.\nSearch your library for an artifact card, put that card onto the battlefield, then shuffle.",
+      "detalhes": {
+        "artista": "Mike Raabe",
+        "set": "Urza's Legacy",
+        "numero": "45",
+        "texto": "As an additional cost to cast this spell, sacrifice an artifact.\nSearch your library for an artifact card, put that card onto the battlefield, then shuffle.",
+        "formato": "Vintage"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/7/d/7da23b15-dfb8-4267-9b33-d7a4c035c434.jpg?1562863289"
+        }
+      ],
+      "importedAt": "2025-12-03T21:57:21.421Z",
+      "set_code": "ulg",
+      "id": 117
+    },
+    {
+      "nome": "Mox Diamond",
+      "preco": "—",
+      "descricao": "Artifact",
+      "custoMana": "0",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1562431287",
+      "resumo": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+      "detalhes": {
+        "artista": "Dan Frazier",
+        "set": "Tempest Remastered",
+        "numero": "228",
+        "texto": "If this artifact would enter, you may discard a land card instead. If you do, put this artifact onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add one mana of any color.",
+        "formato": "Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/b/f/bf9fecfd-d122-422f-bd0a-5bf69b434dfe.jpg?1562431287"
+        }
+      ],
+      "importedAt": "2025-12-03T21:58:52.348Z",
+      "set_code": "tpr",
+      "id": 118
+    },
+    {
+      "nome": "Path to Exile",
+      "preco": "$1.69",
+      "descricao": "Instant",
+      "custoMana": "W",
+      "cores": [
+        "branco"
+      ],
+      "raridade": "Uncommon",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/a/7/a7aed564-2d2d-42c4-bf11-812bc1a0284c.jpg?1712354092",
+      "resumo": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+      "detalhes": {
+        "artista": "Todd Lockwood",
+        "set": "Outlaws of Thunder Junction Commander",
+        "numero": "85",
+        "texto": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/a/7/a7aed564-2d2d-42c4-bf11-812bc1a0284c.jpg?1712354092"
+        }
+      ],
+      "importedAt": "2025-12-03T21:59:45.590Z",
+      "set_code": "otc",
+      "id": 120
+    },
+    {
+      "nome": "Mox Pearl",
+      "preco": "—",
+      "descricao": "Artifact",
+      "custoMana": "0",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Bonus",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/e/d/ed0216a0-c5c9-4a99-b869-53e4d0256326.jpg?1614638847",
+      "resumo": "{T}: Add {W}.",
+      "detalhes": {
+        "artista": "Volkan Baǵa",
+        "set": "Vintage Masters",
+        "numero": "7",
+        "texto": "{T}: Add {W}.",
+        "formato": "Vintage"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/e/d/ed0216a0-c5c9-4a99-b869-53e4d0256326.jpg?1614638847"
+        }
+      ],
+      "importedAt": "2025-12-03T22:10:19.543Z",
+      "set_code": "vma",
+      "id": 121
+    },
+    {
+      "nome": "Eldrazi Linebreaker",
+      "preco": "$0.42",
+      "descricao": "Creature — Eldrazi",
+      "custoMana": "1CR",
+      "cores": [
+        "incolor"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/f/6/f67774a1-f5f8-4b7b-871d-88a1b5e57d27.jpg?1717012147",
+      "resumo": "Devoid (This card has no color.)\nTrample\nAt the beginning of combat on your turn, target creature you control gains haste and gets +X/+0 until end of turn, where X is the number of Eldrazi you control.",
+      "detalhes": {
+        "artista": "Leonardo Santanna",
+        "set": "Modern Horizons 3",
+        "numero": "117",
+        "texto": "Devoid (This card has no color.)\nTrample\nAt the beginning of combat on your turn, target creature you control gains haste and gets +X/+0 until end of turn, where X is the number of Eldrazi you control.",
+        "formato": "Modern, Legacy, Vintage, Commander",
+        "poder": "3",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/f/6/f67774a1-f5f8-4b7b-871d-88a1b5e57d27.jpg?1717012147"
+        }
+      ],
+      "importedAt": "2025-12-06T18:20:10.257Z",
+      "set_code": "mh3",
+      "id": 122
+    },
+    {
+      "nome": "Dr. Madison Li",
+      "preco": "—",
+      "descricao": "Legendary Creature — Human Scientist",
+      "custoMana": "URW",
+      "cores": [
+        "vermelho",
+        "azul",
+        "branco"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/8/c8b582ba-5216-48d7-9306-5c717e81c9b8.jpg?1708744418",
+      "resumo": "Whenever you cast an artifact spell, you get {E} (an energy counter).\n{T}, Pay {E}: Target creature gets +1/+0 and gains trample and haste until end of turn.\n{T}, Pay {E}{E}{E}: Draw a card.\n{T}, Pay {E}{E}{E}{E}{E}: Return target artifact card from your graveyard to the battlefield tapped.",
+      "detalhes": {
+        "artista": "Zuzanna Wużyk",
+        "set": "Fallout",
+        "numero": "531",
+        "texto": "Whenever you cast an artifact spell, you get {E} (an energy counter).\n{T}, Pay {E}: Target creature gets +1/+0 and gains trample and haste until end of turn.\n{T}, Pay {E}{E}{E}: Draw a card.\n{T}, Pay {E}{E}{E}{E}{E}: Return target artifact card from your graveyard to the battlefield tapped.",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "2",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/8/c8b582ba-5216-48d7-9306-5c717e81c9b8.jpg?1708744418"
+        }
+      ],
+      "importedAt": "2025-12-07T16:48:49.045Z",
+      "set_code": "pip",
+      "id": 124
+    },
+    {
+      "nome": "Mutilate",
+      "preco": "$1.78",
+      "descricao": "Sorcery",
+      "custoMana": "2BB",
+      "cores": [
+        "preto"
+      ],
+      "raridade": "Rare",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/0/4/04587192-e5a6-46f6-98b5-3b349d618880.jpg?1562896094",
+      "resumo": "All creatures get -1/-1 until end of turn for each Swamp you control.",
+      "detalhes": {
+        "artista": "Zoltan Boros & Gabor Szikszai",
+        "set": "Duel Decks Anthology: Garruk vs. Liliana",
+        "numero": "55",
+        "texto": "All creatures get -1/-1 until end of turn for each Swamp you control.",
+        "formato": "Modern, Legacy, Vintage, Commander"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/0/4/04587192-e5a6-46f6-98b5-3b349d618880.jpg?1562896094"
+        }
+      ],
+      "importedAt": "2025-12-07T16:49:27.918Z",
+      "set_code": "gvl",
+      "id": 125
+    },
+    {
+      "nome": "Dr. Madison Li",
+      "preco": "$4.92",
+      "descricao": "Legendary Creature — Human Scientist",
+      "custoMana": "URW",
+      "cores": [
+        "vermelho",
+        "azul",
+        "branco"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/c/8/c8b582ba-5216-48d7-9306-5c717e81c9b8.jpg?1708744418",
+      "resumo": "Whenever you cast an artifact spell, you get {E} (an energy counter).\n{T}, Pay {E}: Target creature gets +1/+0 and gains trample and haste until end of turn.\n{T}, Pay {E}{E}{E}: Draw a card.\n{T}, Pay {E}{E}{E}{E}{E}: Return target artifact card from your graveyard to the battlefield tapped.",
+      "detalhes": {
+        "artista": "Zuzanna Wużyk",
+        "set": "Fallout",
+        "numero": "531",
+        "texto": "Whenever you cast an artifact spell, you get {E} (an energy counter).\n{T}, Pay {E}: Target creature gets +1/+0 and gains trample and haste until end of turn.\n{T}, Pay {E}{E}{E}: Draw a card.\n{T}, Pay {E}{E}{E}{E}{E}: Return target artifact card from your graveyard to the battlefield tapped.",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "2",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/c/8/c8b582ba-5216-48d7-9306-5c717e81c9b8.jpg?1708744418"
+        }
+      ],
+      "importedAt": "2025-12-07T16:57:23.273Z",
+      "set_code": "pip",
+      "id": 126
+    },
+    {
+      "nome": "The Wise Mothman",
+      "preco": "$0.44",
+      "descricao": "Legendary Creature — Insect Mutant",
+      "custoMana": "1BGU",
+      "cores": [
+        "preto",
+        "verde",
+        "azul"
+      ],
+      "raridade": "Mythic",
+      "categoria": "Import",
+      "imagem": "https://cards.scryfall.io/normal/front/3/d/3d6d6944-a364-41c2-b824-7a1bf6ad0d1e.jpg?1710673435",
+      "resumo": "Flying\nWhenever The Wise Mothman enters or attacks, each player gets a rad counter.\nWhenever one or more nonland cards are milled, put a +1/+1 counter on each of up to X target creatures, where X is the number of nonland cards milled this way.",
+      "detalhes": {
+        "artista": "Sergei Leoluch Panin",
+        "set": "Fallout",
+        "numero": "4",
+        "texto": "Flying\nWhenever The Wise Mothman enters or attacks, each player gets a rad counter.\nWhenever one or more nonland cards are milled, put a +1/+1 counter on each of up to X target creatures, where X is the number of nonland cards milled this way.",
+        "formato": "Legacy, Vintage, Commander",
+        "poder": "3",
+        "resistencia": "3"
+      },
+      "fotosVinculadas": [
+        {
+          "titulo": "Imagem",
+          "imagem": "https://cards.scryfall.io/normal/front/3/d/3d6d6944-a364-41c2-b824-7a1bf6ad0d1e.jpg?1710673435"
+        }
+      ],
+      "importedAt": "2025-12-07T16:58:50.918Z",
+      "set_code": "pip",
+      "id": 127
+    }
+  ],
+  "colecaoPublica": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    15
+  ],
+  "colecoesPrivadas": [
+    {
+      "id": 1,
+      "usuarioId": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
+      "cartas": [
+        {
+          "id": 20,
+          "adicionadoEm": "2025-12-03T23:02:00.517Z"
+        }
+      ],
+      "destaques": [],
+      "favoritos": []
+    },
+    {
+      "id": 2,
+      "usuarioId": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
+      "cartas": [
+        125,
+        126,
+        127
+      ],
+      "destaques": [],
+      "favoritos": [
+        "123"
+      ]
+    },
+    {
+      "id": 3,
+      "usuarioId": "ea0d96b6-107b-42ac-99b6-000c612d1c4b",
+      "cartas": [
+        {
+          "id": 17,
+          "adicionadoEm": "2025-12-03T22:03:00.517Z"
+        },
+        {
+          "id": 19,
+          "adicionadoEm": "2025-12-03T22:04:00.517Z"
+        },
+        {
+          "id": 21,
+          "adicionadoEm": "2025-12-03T22:05:00.517Z"
+        },
+        {
+          "id": 63,
+          "adicionadoEm": "2025-12-03T22:06:00.517Z"
+        },
+        {
+          "id": 64,
+          "adicionadoEm": "2025-12-03T22:07:00.517Z"
+        },
+        {
+          "id": 65,
+          "adicionadoEm": "2025-12-03T22:08:00.517Z"
+        },
+        {
+          "id": 66,
+          "adicionadoEm": "2025-12-03T22:09:00.517Z"
+        },
+        {
+          "id": 67,
+          "adicionadoEm": "2025-12-03T22:10:00.517Z"
+        },
+        {
+          "id": 6,
+          "adicionadoEm": "2025-12-03T22:11:00.517Z"
+        },
+        {
+          "id": 68,
+          "adicionadoEm": "2025-12-03T22:12:00.517Z"
+        },
+        {
+          "id": 69,
+          "adicionadoEm": "2025-12-03T22:13:00.517Z"
+        },
+        {
+          "id": 70,
+          "adicionadoEm": "2025-12-03T22:14:00.517Z"
+        },
+        {
+          "id": 71,
+          "adicionadoEm": "2025-12-03T22:15:00.517Z"
+        },
+        {
+          "id": 72,
+          "adicionadoEm": "2025-12-03T22:16:00.517Z"
+        },
+        {
+          "id": 73,
+          "adicionadoEm": "2025-12-03T22:17:00.517Z"
+        },
+        {
+          "id": 74,
+          "adicionadoEm": "2025-12-03T22:18:00.517Z"
+        },
+        {
+          "id": 75,
+          "adicionadoEm": "2025-12-03T22:19:00.517Z"
+        },
+        {
+          "id": 76,
+          "adicionadoEm": "2025-12-03T22:20:00.517Z"
+        },
+        {
+          "id": 77,
+          "adicionadoEm": "2025-12-03T22:21:00.517Z"
+        },
+        {
+          "id": 78,
+          "adicionadoEm": "2025-12-03T22:22:00.517Z"
+        },
+        {
+          "id": 79,
+          "adicionadoEm": "2025-12-03T22:23:00.517Z"
+        },
+        {
+          "id": 80,
+          "adicionadoEm": "2025-12-03T22:24:00.517Z"
+        },
+        {
+          "id": 81,
+          "adicionadoEm": "2025-12-03T22:25:00.517Z"
+        },
+        {
+          "id": 82,
+          "adicionadoEm": "2025-12-03T22:26:00.517Z"
+        },
+        {
+          "id": 83,
+          "adicionadoEm": "2025-12-03T22:27:00.517Z"
+        },
+        {
+          "id": 84,
+          "adicionadoEm": "2025-12-03T22:28:00.517Z"
+        },
+        {
+          "id": 85,
+          "adicionadoEm": "2025-12-03T22:29:00.517Z"
+        },
+        {
+          "id": 86,
+          "adicionadoEm": "2025-12-03T22:30:00.517Z"
+        },
+        {
+          "id": 87,
+          "adicionadoEm": "2025-12-03T22:31:00.517Z"
+        },
+        {
+          "id": 88,
+          "adicionadoEm": "2025-12-03T22:32:00.517Z"
+        },
+        {
+          "id": 89,
+          "adicionadoEm": "2025-12-03T22:33:00.517Z"
+        },
+        {
+          "id": 90,
+          "adicionadoEm": "2025-12-03T22:34:00.517Z"
+        },
+        {
+          "id": 91,
+          "adicionadoEm": "2025-12-03T22:35:00.517Z"
+        },
+        {
+          "id": 92,
+          "adicionadoEm": "2025-12-03T22:36:00.517Z"
+        },
+        {
+          "id": 93,
+          "adicionadoEm": "2025-12-03T22:37:00.517Z"
+        },
+        {
+          "id": 94,
+          "adicionadoEm": "2025-12-03T22:38:00.517Z"
+        },
+        {
+          "id": 95,
+          "adicionadoEm": "2025-12-03T22:39:00.517Z"
+        },
+        {
+          "id": 96,
+          "adicionadoEm": "2025-12-03T22:40:00.517Z"
+        },
+        {
+          "id": 97,
+          "adicionadoEm": "2025-12-03T22:41:00.517Z"
+        },
+        {
+          "id": 98,
+          "adicionadoEm": "2025-12-03T22:42:00.517Z"
+        },
+        {
+          "id": 99,
+          "adicionadoEm": "2025-12-03T22:43:00.517Z"
+        },
+        {
+          "id": 100,
+          "adicionadoEm": "2025-12-03T22:44:00.517Z"
+        },
+        {
+          "id": 101,
+          "adicionadoEm": "2025-12-03T22:45:00.517Z"
+        },
+        {
+          "id": 102,
+          "adicionadoEm": "2025-12-03T22:46:00.517Z"
+        },
+        {
+          "id": 103,
+          "adicionadoEm": "2025-12-03T22:47:00.517Z"
+        },
+        {
+          "id": 104,
+          "adicionadoEm": "2025-12-03T22:48:00.517Z"
+        },
+        {
+          "id": 105,
+          "adicionadoEm": "2025-12-03T22:49:00.517Z"
+        },
+        {
+          "id": 20,
+          "adicionadoEm": "2025-12-03T22:50:00.517Z"
+        },
+        {
+          "id": 110,
+          "adicionadoEm": "2025-12-03T22:51:00.517Z"
+        },
+        {
+          "id": 111,
+          "adicionadoEm": "2025-12-03T22:52:00.517Z"
+        },
+        {
+          "id": 32,
+          "adicionadoEm": "2025-12-03T22:53:00.517Z"
+        },
+        {
+          "id": 114,
+          "adicionadoEm": "2025-12-03T22:54:00.517Z"
+        },
+        {
+          "id": 113,
+          "adicionadoEm": "2025-12-03T22:55:00.517Z"
+        },
+        {
+          "id": 115,
+          "adicionadoEm": "2025-12-03T22:56:00.517Z"
+        },
+        {
+          "id": 116,
+          "adicionadoEm": "2025-12-03T22:57:00.517Z"
+        },
+        {
+          "id": 117,
+          "adicionadoEm": "2025-12-03T22:58:00.517Z"
+        },
+        {
+          "id": 118,
+          "adicionadoEm": "2025-12-03T22:59:00.517Z"
+        },
+        {
+          "id": 119,
+          "adicionadoEm": "2025-12-03T23:00:00.517Z"
+        },
+        {
+          "id": 120,
+          "adicionadoEm": "2025-12-03T23:01:00.517Z"
+        },
+        {
+          "id": 121,
+          "adicionadoEm": "2025-12-03T23:02:00.517Z"
+        },
+        2,
+        122
+      ],
+      "destaques": [
+        19,
+        20,
+        21,
+        63,
+        64,
+        65,
+        113,
+        117,
+        6
+      ],
+      "favoritos": [
+        "6",
+        "4",
+        "19",
+        "20",
+        "21",
+        "24",
+        "27",
+        "98",
+        "5",
+        "16",
+        "18",
+        "22",
+        "23",
+        "25",
+        "26",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "35",
+        "36",
+        "34",
+        "33",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60"
+      ]
+    },
+    {
+      "usuarioId": "39c8d605-ef11-442b-8f08-1639026fb50e",
+      "cartas": [],
+      "destaques": [],
+      "favoritos": [],
+      "id": 4
+    }
+  ]
+}
